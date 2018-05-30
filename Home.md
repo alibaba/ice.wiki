@@ -1,3 +1,4 @@
 ## 开发者文档
 - [如何实现动态加载](dynamic-load)
 - [如何跳转页面](router-change)
+- [如何定义全局变量](global-env)
