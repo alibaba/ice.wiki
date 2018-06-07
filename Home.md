@@ -8,3 +8,8 @@
 ## Iceworks Beta 版本
 
 - [Linux Beta 试用版本](Linux)
+
+## 推荐阅读
+
+- [飞冰（ICE）正式版发布](https://zhuanlan.zhihu.com/p/34265596)
+- [飞冰 2.0 正式发布并支持 Vue 项目开发](https://zhuanlan.zhihu.com/p/36580496)
