@@ -12,7 +12,7 @@
 ## Iceworks 操作说明
 - [自定义模板](自定义模板)
 
-## Iceworks Beta 版本
+## Linux Beta 版本
 
 - [Linux Beta 试用版本](Linux-Beta-试用版本)
 
