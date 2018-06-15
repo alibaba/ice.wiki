@@ -11,6 +11,7 @@
 
 ## Iceworks 操作说明
 - [自定义模板](自定义模板)
+- [阿里云 OSS](阿里云-OSS)
 
 ## Linux Beta 版本
 
