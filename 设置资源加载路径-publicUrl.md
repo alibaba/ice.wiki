@@ -2,7 +2,7 @@ publicPath 指定在浏览器中所引用的「此输出目录对应的公开 UR
 
 该选项的值是以 runtime(运行时) 或 loader(载入时) 所创建的每个 URL 为前缀。因此，在多数情况下，此选项的值都会以 `/` 结束。
 
-在 Iceworks 中的 publicUrl 默认值是是 `/`。
+在 Iceworks 中的 publicPath 默认值是是 `/`。
 
 例如构建后的内容是
 
@@ -17,7 +17,7 @@ publicPath 指定在浏览器中所引用的「此输出目录对应的公开 UR
 
 ## 场景1
 
-如果访问的地址是 `http://example.com/admin/index.html` 并且 js css 文件存放地址与 html 一样，此时需要设置 `publicUrl` 为 `/admin/`
+如果访问的地址是 `http://example.com/admin/index.html` 并且 js css 文件存放地址与 html 一样，此时需要设置 `publicPath` 为 `/admin/`
 
 修改项目根目录下 `.webpackrc.js` 文件
 
@@ -25,14 +25,14 @@ publicPath 指定在浏览器中所引用的「此输出目录对应的公开 UR
 module.exports = {
   // 其他配置
   output: {
-    publicUrl: '/admin/'
+    publicPath: '/admin/'
   }
 }
 ```
 
 ## 场景2
 
-如果访问的地址是 `http://example.com/admin/index.html` 但 js css 文件存放地址与 html 不一样，比如：`http://cdn.com/index.js` 此时需要设置 `publicUrl` 为 `http://cdn.com/`
+如果访问的地址是 `http://example.com/admin/index.html` 但 js css 文件存放地址与 html 不一样，比如：`http://cdn.com/index.js` 此时需要设置 `publicPath` 为 `http://cdn.com/`
 
 修改项目根目录下 `.webpackrc.js` 文件
 
@@ -40,7 +40,7 @@ module.exports = {
 module.exports = {
   // 其他配置
   output: {
-    publicUrl: 'http://cdn.com/'
+    publicPath: 'http://cdn.com/'
   }
 }
 ```
