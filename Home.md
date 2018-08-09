@@ -31,7 +31,7 @@
 
 ## Linux Beta 版本
 
-- [Linux Beta 试用版本](Linux-Beta-试用版本)
+- [Linux Beta 试用版本](Linux)
 
 ## 推荐阅读
 
