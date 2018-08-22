@@ -6,6 +6,10 @@ Linux 版本尚未支持自动更新，如需要新版本，请重新下载安�
 
 # 版本列表
 
+## 2.6.0-beta
+  - [Iceworks-x86_64-2.6.0-beta.AppImage](https://iceworks-beta.oss-cn-hangzhou.aliyuncs.com/linux/Iceworks-x86_64-2.6.0-beta.AppImage)
+  - [Iceworks-amd64-2.6.0-beta.deb](https://iceworks-beta.oss-cn-hangzhou.aliyuncs.com/linux/Iceworks-amd64-2.6.0-beta.deb)
+
 ## 2.0.0-beta
   - [Iceworks-x86_64-2.0.0-beta.AppImage](https://iceworks-beta.oss-cn-hangzhou.aliyuncs.com/linux/Iceworks-x86_64-2.0.0-beta.AppImage)
   - [Iceworks-amd64-2.0.0-beta.deb](https://iceworks-beta.oss-cn-hangzhou.aliyuncs.com/linux/Iceworks-amd64-2.0.0-beta.deb)
