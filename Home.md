@@ -42,3 +42,6 @@
 ## Iceworks 历史版本
 
 - [Iceworks 历史版本列表](Iceworks-历史版本列表)
+
+## Iceworks 版本更新记录
+- [2.7.0](2.7.0)
