@@ -8,8 +8,8 @@ Iceworks 默认内置了 VSCode、SublimeText、Atom、WebStorm 等，没法覆�
 
 可以通过命令行唤起编辑器
 
-Sublime Text 设置方法：https://www.sublimetext.com/docs/3/osx_command_line.html
-VSCode 设置方法： https://code.visualstudio.com/docs/editor/command-line
+- Sublime Text 设置方法：https://www.sublimetext.com/docs/3/osx_command_line.html
+- VSCode 设置方法： https://code.visualstudio.com/docs/editor/command-line
 
 > 其他编辑器请自行搜索配置方法
 
