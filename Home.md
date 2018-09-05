@@ -13,6 +13,7 @@
 - [响应式方案](响应式方案)
 - [Vue-物料支持计划](Vue-物料支持计划)
 - [设置项目为多页应用](设置项目为多页应用)
+- [修改项目 Router 类型为 BrowserRouter](browser-router)
 
 ## Iceworks 操作说明
 - [自定义模板](自定义模板)
