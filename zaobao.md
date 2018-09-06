@@ -3,10 +3,11 @@
 
 ## @ 2018.09.07
 
-* React application prototyping tool for developers and designers，https://github.com/React-Proto/react-proto
+* 介绍了一些基础的 react 知识点，可以作为基础入门了解 https://segmentfault.com/a/1190000016281174
+* 精读《高性能 javascript》  https://segmentfault.com/a/1190000016276287
+* Vue-cli@3.0 插件系统简析 https://juejin.im/post/5b8f586c5188255c9d55eedf
 * immer@1.5.0，支持 patches，可以方便地实现增量修改、redo/undo 等，https://github.com/mweststrate/immer#patches
-* Vue-cli@3.0 插件系统简析，https://juejin.im/post/5b8f586c5188255c9d55eedf
-* VSCode 更新 1.27，https://code.visualstudio.com/updates/v1_27
+* VSCode 更新 1.27 https://code.visualstudio.com/updates/v1_27
 * dss，类似 css modules，支持 css 子集，https://dss-lang.com/
 * Pose 支持 vue，颜值不错的动画库，https://popmotion.io/blog/20180904-introducing-pose-for-vue/
 
