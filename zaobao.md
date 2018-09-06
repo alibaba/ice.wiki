@@ -13,4 +13,4 @@
 
 ---
 
-可以在 https://github.com/alibaba/ice/wiki#%E6%97%A9%E6%8A%A5 查看历史记录
+可以在 https://github.com/alibaba/ice/wiki/zaobao 查看历史记录
