@@ -11,6 +11,24 @@
 * dss，类似 css modules，支持 css 子集 https://dss-lang.com/
 * Pose 支持 vue，颜值不错的动画库 https://popmotion.io/blog/20180904-introducing-pose-for-vue/
 
+## @ 2018.09.10
+* Hacker News 8 月招聘趋势榜：React 连续 15 月登顶，Python 卫冕编程语言  https://www.hntrends.com/2018/aug-summer-hiring-heats-up-react-fire.html
+* Wexond：一个基于 Electron 和 React 构建的'Web浏览器'  https://github.com/wexond/wexond
+* 专访尤雨溪：先别管4.0了，Vue CLI重构了解一下 http://www.infoq.com/cn/news/2018/09/vue-v3-refactoring
+* 小程序开发攻略，很全很不错的总结 https://juejin.im/post/5b8fd1416fb9a05cf3710690
+* 通过 webpack-web-app-manifest-plugins 生成一个 PWA manifest 并与 assets JSON 集成  https://github.com/tumblr/webpack-web-app-manifest-plugin
+* size-plugin：跟踪不同构建前后，webpack 压缩后资源大小变化  https://github.com/GoogleChromeLabs/size-plugin
+* 如何保障前端项目代码质量  https://lzw.me/a/fed-code-quality.html
+
+## @ 2018.09.11
+* 为小程序搭把手，小程序「云开发」能力上线  https://mp.weixin.qq.com/s/3F4p9GB2eFRhkOmnLna-Mw
+* GitHub.com 将 jQuery 完全从前端代码中移除 https://mp.weixin.qq.com/s/dosc69vOkDLUfBGqw8WRsA
+* 即将发布的JavaScript2018：异步生成器，更好的正则表达式  https://www.zcfy.cc/article/what-s-coming-up-in-javascript-2018-async-generators-better-regex
+* 无外部依赖的 React 地图组件 https://github.com/mariusandra/pigeon-maps
+* Vue 应用性能优化指南 https://juejin.im/post/5b960fcae51d450e9d645c5f
+* 如何打造一款静态开源站点搭建工具 https://juejin.im/post/5b95dbeee51d450e51624539
+* 前端性能优化—js代码打包 https://juejin.im/post/5b9550806fb9a05cff31f7b3
+
 ---
 
 可以在 https://github.com/alibaba/ice/wiki/zaobao 查看历史记录
