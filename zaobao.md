@@ -32,10 +32,11 @@
 ## @ 2018.09.12
 * 在 Chrome 10 周年之际，正式发布 69 版本，整体 UI 重新设计，同时iOS 版本重新将工具栏放置在了底部，还特意更新了彩蛋 https://blog.chromium.org/2018/09/the-capable-web-10-year-retrospective.html
 * Firefox 62 正式发布，带来可变字体（Variable Fonts）的支持，现在主流浏览器均已支持 https://hacks.mozilla.org/2018/09/variable-fonts-arrive-in-firefox-62/
-* V8 实现了 globalThis 属性，编写访问全局对象的可移植 ECMAScript 代码将会变得更加容易，DOM 、Worker、Node.js 三种环境下的任意作用域都能直接访问到全局对像的全局属性  https://groups.google.com/a/chromium.org/forum/#!msg/blink-dev/6fxzDrO-9Oc/Pm4cGt8qBAAJ
+* * Git 更新 2.19  https://blog.github.com/2018-09-10-highlights-from-git-2-19 
+* VSCode 更新，支持在编辑器里管理 Github PR  https://code.visualstudio.com/blogs/2018/09/10/introducing-github-pullrequests
+* MDN 的命令行版本，可以比较方便地查看接口兼容情况  https://github.com/epistemex/mdncomp
 * Code Review 在丁香医生前端团队的实践 https://juejin.im/post/5b97d684e51d450ea363092f
 * 【译】使用 webpack 进行 web 性能优化 https://juejin.im/post/5b976f4b5188255c865e0240
-* 五分钟 Styled-components 高级使用技巧 https://mp.weixin.qq.com/s/Pzv_WMW0xyyPSNqW5-JIqA
 * JavaScript 初学者教程 https://segmentfault.com/a/1190000016337325
 
 ---
