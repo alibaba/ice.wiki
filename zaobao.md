@@ -39,6 +39,18 @@
 * 【译】使用 webpack 进行 web 性能优化 https://juejin.im/post/5b976f4b5188255c865e0240
 * JavaScript 初学者教程 https://segmentfault.com/a/1190000016337325
 
+## 早报 @ 2018.9.13
+
+* Github Desktop 发布 1.4，merge 之前显示是否有冲突 https://blog.github.com/2018-09-12-github-desktop-1-4/
+* WebAssembly 介绍，How and Why https://blog.logrocket.com/webassembly-how-and-why-559b7f96cd71
+* 利用 componentDidCatch + noscript 解决 JavaScript 出错时的可用性问题，https://hugogiraudel.com/2018/08/13/recovering-from-javascript-errors/
+* 75CDN 增加 ES Module 支持 https://75team.com/post/75cdn-es-module.html
+* 新书 Learning GraphQL，http://shop.oreilly.com/product/0636920137269.do
+* 通过vue-cli3构建一个SSR应用程序 https://juejin.im/post/5b98e5875188255c8320f88a
+* React 从渲染原理到性能优化相关文章 https://zhuanlan.zhihu.com/p/43145754
+* React 进阶设计与控制权问题 https://juejin.im/post/5b98e791f265da0a906f5868
+
+
 ---
 
 可以在 https://github.com/alibaba/ice/wiki/zaobao 查看历史记录
