@@ -5,11 +5,6 @@
 
 ```js
 module.exports = {
-  resolve: {
-    alias: {
-      '@': path.resolve('src'),
-    },
-  },
   optimization: {
     splitChunks: {
       cacheGroups: {
