@@ -3,7 +3,7 @@
 - [离线化构建项目](离线化构建项目)
 - 资源优化相关
     - [如何减少图表资源文件大小](如何减少图表资源文件大小)
-    - [使用 CDN 方式加载 @icedesign/base](how-to-optimize-icedesign-base)
+    - [自定义 splitChunks  @icedesign/base](how-to-optimize-icedesign-base)
 - [如何字体本地化](如何字体本地化)
 - [如何加载本地图片](如何加载本地图片)
 - [如何定义全局环境变量](如何定义全局环境变量)
