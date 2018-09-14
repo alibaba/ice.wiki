@@ -50,6 +50,16 @@
 * React 从渲染原理到性能优化相关文章 https://zhuanlan.zhihu.com/p/43145754
 * React 进阶设计与控制权问题 https://juejin.im/post/5b98e791f265da0a906f5868
 
+## 早报 @ 2018.9.14
+
+* React Native 发布 0.57 版本 https://github.com/react-native-community/react-native-releases/blob/master/CHANGELOG.md#057
+* 介绍 React 16.5 引入的 Profiler https://reactjs.org/blog/2018/09/10/introducing-the-react-profiler.html
+* The Rise of Immer in React  https://www.netlify.com/blog/2018/09/12/the-rise-of-immer-in-react/
+* 盘点 React 16.0 ~ 16.5 主要更新及其应用  https://zhuanlan.zhihu.com/p/44452592
+* 用于 React 和 React Native 应用下一代数据库 https://github.com/Nozbe/WatermelonDB
+* JavaScript 日期处理库 https://github.com/date-fns/date-fns
+* You Dont Need 系列推荐都不错 https://github.com/you-dont-need
+* 让分享的代码截图好看点，可以自动渲染代码并截图  https://github.com/dawnlabs/carbon
 
 ---
 
