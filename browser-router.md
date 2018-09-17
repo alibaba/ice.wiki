@@ -14,7 +14,9 @@ module.exports = {
 
 ## 修改 `router.jsx` 
 
+将 `HashRouter` 修改为 `BrowserRouter`
+
 ```diff
--import {HashRouter as Router } from 'react-router-dom';
-+import {BrowserRouter as Router } from 'react-router-dom';
+-import { HashRouter as Router } from 'react-router-dom';
++import { BrowserRouter as Router } from 'react-router-dom';
 ```
