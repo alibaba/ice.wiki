@@ -61,6 +61,18 @@
 * You Dont Need 系列推荐都不错 https://github.com/you-dont-need
 * 让分享的代码截图好看点，可以自动渲染代码并截图  https://github.com/dawnlabs/carbon
 
+
+## 早报 @ 2018.9.17
+
+- Next Generation Package Management https://blog.npmjs.org/post/178027064160/next-generation-package-management
+- 【译】如何高效的使用 Git https://crossoverjie.top/2018/09/07/translation/how-to-use-git-efficiently/?hmsr=toutiao.io&utm_medium=toutiao.io&utm_source=toutiao.io
+- 深入理解 ES Module https://zhuanlan.zhihu.com/p/40733281
+- TypeScript 3.0重磅发布，新特性详解！ https://mp.weixin.qq.com/s/qLyXpECAUai26fWUkUuxpg
+- 推荐 TypeScript 学习资源合集 https://github.com/semlinker/awesome-typescript
+- Webpack 4 和单页应用入门 https://juejin.im/entry/5b63eb8bf265da0f98317441
+- NoForm 一个更好的表单解决方案  https://zhuanlan.zhihu.com/p/44120143
+- JavaScript数组去重（12种方法，史上最全） https://segmentfault.com/a/1190000016418021
+
 ---
 
 可以在 https://github.com/alibaba/ice/wiki/zaobao 查看历史记录
