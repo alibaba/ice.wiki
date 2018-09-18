@@ -1,6 +1,16 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-09-18
+
+- 缓存 response 优化页面响应速度 https://zhuanlan.zhihu.com/p/44710153
+- [译] this（他喵的）到底是什么 — 理解 JavaScript 中的 this、call、apply 和 bind  https://juejin.im/post/5b9f176b6fb9a05d3827d03f
+- 你不曾察觉的隐患：危险的 target="_blank" 与 “opener” https://segmentfault.com/a/1190000016421263
+- ECMAScript7规范中的 instanceof 操作符 https://segmentfault.com/a/1190000016416528
+- V8十年故事：从农场诞生的星球最强JS引擎 https://mp.weixin.qq.com/s/Z2nm2wYC5GV6OadcgKcPbA
+- 阿里巴巴开源 Java 诊断利器 Arthas（阿尔萨斯）https://www.oschina.net/p/arthas?from=20180916
+- 微信机器人 https://github.com/Chatie/wechaty
+
 ## @ 2018.09.07
 * React 发布 16.5.0 https://github.com/facebook/react/releases/tag/v16.5.0
 * styled-components 发布 v4 https://medium.com/styled-components/announcing-styled-components-v4-better-faster-stronger-3fe1aba1a112
