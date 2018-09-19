@@ -1,6 +1,22 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-09-19
+
+
+- 多端统一开发框架 Taro 1.0 正式发布 https://www.oschina.net/news/100095/taro-1-0-0-released
+-  iOS 12 JS数组Bug，可能带来互联网风波，附修复方法 https://segmentfault.com/a/1190000016448062
+- Kitchen 智能排版，解放排版生产力 https://zhuanlan.zhihu.com/p/44763179
+- 用Gitlab持续集成解放你的双手 https://segmentfault.com/a/1190000016446473
+- VsCode读取项目文件的Eslint规则 保存时自动修复格式错误 https://juejin.im/post/5b9dee8ff265da0afe62d1dd
+- NodeJS 如何调用 DLL 模块 https://mp.weixin.qq.com/s/6qsGi-ASvmAycfBGo4go-w
+- 前端代理利器：Chrome 浏览器插件 xswitch  https://github.com/yize/xswitch
+
+---
+
+可以在 https://github.com/alibaba/ice/wiki/zaobao 查看历史记录
+
+
 ## 早报@2018-09-18
 
 - 缓存 response 优化页面响应速度 https://zhuanlan.zhihu.com/p/44710153
