@@ -1,6 +1,19 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-09-20
+
+- React 官方发布性能分析插件 Profiler https://mp.weixin.qq.com/s/k-icCIEOHkGmV-cBJ0HUGQ
+- 那些必会用到的 ES6 精粹 https://segmentfault.com/a/1190000016460779
+- 让你的Webpack起飞—考拉会员后台Webpack优化实战 https://zhuanlan.zhihu.com/p/42465502
+- 使用Taro框架开发小程序 https://juejin.im/post/5ba0a53af265da0ab5037234
+- Electron 发布 3.0 https://electronjs.org/blog/electron-3-0
+- Next.js 7 发布，重新编译速度提高 42% https://www.oschina.net/news/100156/next-js-7-released
+
+---
+
+可以在 https://github.com/alibaba/ice/wiki/zaobao 查看历史记录
+
 ## 早报@2018-09-19
 
 
