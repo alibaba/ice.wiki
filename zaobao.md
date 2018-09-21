@@ -1,6 +1,21 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-09-21
+
+- [经验分享] axios基于常见业务场景的二次封装 https://segmentfault.com/a/1190000016474460
+- [经验分享] https://segmentfault.com/a/1190000016469959 https://segmentfault.com/a/1190000016469959
+- [经验分享] 一行代码完成 JAVA 的 EXCEL 读写——EasyExcel 的方法封装 https://juejin.im/post/5ba320546fb9a05d0b14304b
+-  https://juejin.im/post/5ba2fa43e51d450e5d0b0676
+- [文章]【英】 Babel 与 TypeScript：完美联姻 https://medium.com/dailyjs/typescript-babel-ce24f724398
+- [文章]【译】 Flutter 发布预览版2.0 : 完美适配 iOS丨Google 开发者大会2018 https://juejin.im/post/5ba3133b5188255c7663f485
+- [文章]【译】 你所要知道关于 Node.js Streams 的一切 https://zhuanlan.zhihu.com/p/44809689
+- [类库推荐] 高效的大型列表与表格数据渲染组件（解决大数据渲染性能问题） https://bvaughn.github.io/react-virtualized
+
+---
+
+可以在 https://github.com/alibaba/ice/wiki/zaobao 查看历史记录
+
 ## 早报@2018-09-20
 
 - React 官方发布性能分析插件 Profiler https://mp.weixin.qq.com/s/k-icCIEOHkGmV-cBJ0HUGQ
