@@ -4,9 +4,9 @@
 ## 早报@2018-09-21
 
 - [经验分享] axios基于常见业务场景的二次封装 https://segmentfault.com/a/1190000016474460
-- [经验分享] https://segmentfault.com/a/1190000016469959 https://segmentfault.com/a/1190000016469959
+- [经验分享]三大图表库：ECharts 、 BizCharts 和 G2，该如何选择？ https://segmentfault.com/a/1190000016469959
 - [经验分享] 一行代码完成 JAVA 的 EXCEL 读写——EasyExcel 的方法封装 https://juejin.im/post/5ba320546fb9a05d0b14304b
--  https://juejin.im/post/5ba2fa43e51d450e5d0b0676
+- [文章] 云开发初探 —— 更简便的小程序开发模式丨掘金开发者大会 https://juejin.im/post/5ba2fa43e51d450e5d0b0676
 - [文章]【英】 Babel 与 TypeScript：完美联姻 https://medium.com/dailyjs/typescript-babel-ce24f724398
 - [文章]【译】 Flutter 发布预览版2.0 : 完美适配 iOS丨Google 开发者大会2018 https://juejin.im/post/5ba3133b5188255c7663f485
 - [文章]【译】 你所要知道关于 Node.js Streams 的一切 https://zhuanlan.zhihu.com/p/44809689
