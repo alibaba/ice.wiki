@@ -1,6 +1,16 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-09-25
+
+- [新闻] Iceworks 支持小程序开发 https://juejin.im/post/5ba4befe6fb9a05d096550f3
+- [新闻] Next.js 7 更新 https://nextjs.org/blog/next-7/
+- [经验分享] 为什么说React 16是开发者的福音？ https://mp.weixin.qq.com/s/DTJTXQhGXW7HZpaCy9rgIg
+- [经验分享] 精准操控的滚动体验，浅谈新标准 Scroll Snap https://juejin.im/post/5ba079e86fb9a05d1227fddb
+- [经验分享] 美团外卖小程序的探索和实践  https://juejin.im/post/5ba1ba036fb9a05d3155056c
+- [文章] 译 Electron 3.0.0 更新 https://mp.weixin.qq.com/s/uCjXvRDJe6ehwaZ49lhdgQ
+- [类库推荐] grapesjs，可视化工具 https://github.com/artf/grapesjs
+
 ## 早报@2018-09-21
 
 - [经验分享] axios基于常见业务场景的二次封装 https://segmentfault.com/a/1190000016474460
