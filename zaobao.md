@@ -1,6 +1,18 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-09-26
+
+* 接口管理平台 YApi v1.3.23 发布：  https://github.com/YMFE/yapi
+* 小程序框架 Westore 1.0 发布： https://github.com/dntzhang/westore
+* Swift 4.2 Released https://swift.org/blog/swift-4-2-released/
+* 微信开源基于 mmap 内存映射的 key-value 组件 MMKV https://github.com/Tencent/MMKV
+* A realtime Database for the Web： https://github.com/pubkey/rxdb
+* JS-Native 交互电子书 https://juejin.im/post/5ba03ea25188255c3f6bcc8c
+* 2018苹果最新规范及适配整理 https://www.zcool.com.cn/article/ZNzc2OTI4.html
+* JavaScript Symbols, Iterators, Generators, Async/Await, and Async Iterators  https://juejin.im/post/5ba99c33e51d450e9a2e2e4d
+
+
 ## 早报@2018-09-25
 
 - [新闻] Iceworks 支持小程序开发 https://juejin.im/post/5ba4befe6fb9a05d096550f3
