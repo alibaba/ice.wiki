@@ -1,6 +1,19 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+
+## 早报 @ 2018.9.27
+
+* next.js 发布 7.0，webpack@4、babel@7、hard-source-webpack-plugin 等，https://github.com/zeit/next.js/releases/tag/7.0.0
+* nuxt.js 发布 2.0，https://github.com/nuxt/nuxt.js/releases/tag/v2.0.0
+* trix 发布 1.0，Basecamp 出的富文本编辑器  https://github.com/basecamp/trix/releases/tag/1.0.0
+* Facebook 开源 skip lang http://skiplang.com/
+* Implementing single file Web Components，类似 vuex 的方式 https://medium.com/content-uneditable/implementing-single-file-web-components-22adeaa0cd17
+* [前端开发]--分享个人习惯的命名方式  https://juejin.im/post/5b6ad6b0e51d4519171766e2
+* React Context API 使用 https://juejin.im/post/5baa1f09f265da0a867c3b78
+* Airbnb 中的 React 性能优化 https://juejin.im/entry/5bab390c5188255c8a06013f
+* A JavaScript Typing Animation Library  https://github.com/mattboldt/typed.js
+
 ## 早报@2018-09-26
 
 * 接口管理平台 YApi v1.3.23 发布：  https://github.com/YMFE/yapi
