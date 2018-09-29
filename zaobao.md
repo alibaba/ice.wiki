@@ -1,12 +1,23 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报 @ 2018.9.29
+
+* Facebook 开源 Skip，面向对象+函数式编程语言 https://github.com/skiplang/skip
+* SmartGit 18.1.5 发布，跨平台 Git 客户端 https://www.syntevo.com/smartgit/download/
+* Ubuntu 18.10 公测版发布，正式版10月18日上线 http://releases.ubuntu.com/18.10/
+* React Suite 一套 React 组件库，发布  3.3.0 发布，升级 Babel 7 https://github.com/rsuite/rsuite
+* Nginx与前端开发 https://juejin.im/post/5bacbd395188255c8d0fd4b2
+* Webpack 工作流 https://juejin.im/post/5badd0c5e51d450e4437f07a
+* 前端安全如何防止XSS攻击 https://juejin.im/post/5bad9140e51d450e935c6d64
+* 首屏优化实践 https://juejin.im/entry/5bacd491e51d450e4f38d30a
+
 ## 早报 @ 2018.9.28
 
 * TensorFlow 1.11.0 正式发布，谷歌开源的机器学习框架 https://github.com/tensorflow/tensorflow/releases/tag/v1.11.0
 * Angular 6.1.9 和 7.0.0-beta.7 发布 https://github.com/angular/angular/releases
 * 一个在 Electron 里面使用 React 开发的浏览器 https://github.com/wexond/wexond
-* 每天开源的 React Native 组件库 https://github.com/meituan/beeshell
+* 美团开源的 React Native 组件库 https://github.com/meituan/beeshell
 * lozad.js ﹣ 高性能、无依赖的纯 JS 任意元素懒加载插件 https://github.com/ApoorvSaxena/lozad.js
 * 深入理解 TypeScript https://jkchao.github.io/typescript-book-chinese/
 * 前端精读周刊 https://github.com/dt-fe/weekly
