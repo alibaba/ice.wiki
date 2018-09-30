@@ -1,6 +1,17 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+ ## 早报 @ 2018.9.30
+
+* 腾讯开源 UI 自动化测试框架 FAT，覆盖微信 H5 与小程序 https://github.com/Tencent/FAutoTest
+* TypeScript 3.1.1 Released https://blogs.msdn.microsoft.com/typescript/announcing-typescript-3-1/
+* CodeSandbox推出容器，进化为WebIDE https://mp.weixin.qq.com/s/8VwdpWChYMcC5awtXubWgQ
+* 最快的方式测量屏幕上所有东西的尺寸，切图必备  https://getpixelsnap.com/
+* GraphQL 可视化编辑器工具 https://github.com/slothking-online/graphql-editor
+* RxJS 优质文章翻译 https://github.com/RxJS-CN/rxjs-articles-translation
+* 模块化思考，原则，设计模式和最佳实践 https://github.com/mjavascript/mastering-modular-javascript
+* javascript 精选代码片段 https://github.com/30-seconds/30-seconds-of-code
+
 ## 早报 @ 2018.9.29
 
 * Facebook 开源 Skip，面向对象+函数式编程语言 https://github.com/skiplang/skip
