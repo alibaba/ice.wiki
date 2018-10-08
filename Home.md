@@ -25,6 +25,10 @@
 - [自定义页面模板](自定义页面模板)
 - [如何自定义编辑器启动](custom-editor)
 
+## iceworks 模板配置
+
+- [模板项目配置文件 scaffoldrc.json](iceworks-scaffoldrc)
+
 ## Ice Design Pro 使用文档
 - [开始使用](开始使用)
 - [布局](布局)
