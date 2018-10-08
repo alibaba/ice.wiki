@@ -1,6 +1,12 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+ ## 早报 @ 2018.10.08
+- [新闻] 重磅！尤雨溪发布Vue 3.0开发路线 https://mp.weixin.qq.com/s/k6OhMNrpagtTmbhkW-tmZg
+- [新闻] Create React App 2.0正式版发布，不再支持 Node 6 https://mp.weixin.qq.com/s/3kKDvrvnUhYdnoz4qmUivg
+- [新闻] Parcel v1.10.0发布，默认支持 Babel 7、Flow、Elm等 https://mp.weixin.qq.com/s/XHcgOFh19k4MzBo8gSlE4w
+- [经验分享] JavaScript字符串操作方法大全，包含ES6方法 https://segmentfault.com/a/1190000016603159
+
  ## 早报 @ 2018.9.30
 
 * 腾讯开源 UI 自动化测试框架 FAT，覆盖微信 H5 与小程序 https://github.com/Tencent/FAutoTest
