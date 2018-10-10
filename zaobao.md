@@ -1,6 +1,28 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报 @ 2018.10.10
+
+* Node.js 基金会和 JS 基金会宣布他们正考虑合并 https://medium.com/@nodejs/the-node-js-foundation-and-js-foundation-announce-an-intent-to-merge-a-message-from-the-boards-8a2e4a5cbd2b
+* Mozilla 推出 Firefox Reality，一款开源的 VR 浏览器，可以快捷的在首屏幕发现新 VR 体验和新 VR 游戏  https://blog.mozilla.org/blog/2018/09/18/firefox-reality-now-available/
+* Google 发布 Project Stream，一个目标是在浏览器端可流畅运行 3A 级游戏的项目 https://blog.google/technology/developers/pushing-limits-streaming-technology/
+* Wax 一个尝试将 Web Audio 元素用 JSX 方式表示和操控的库 https://github.com/jamesseanwright/wax
+* paper 一个适用于 react native 的 Material Design 的 UI 库  https://callstack.github.io/react-native-paper/
+* Tailwindcss 一个辅助快速 UI 开发的 CSS 框架  https://github.com/tailwindcss/tailwindcss
+* Vue 富文本 https://github.com/heyscrumpy/tiptap
+* Mac 应用程序、软件以及工具分享 https://github.com/jaywcjlove/awesome-mac
+
+ ## 早报 @ 2018.10.09
+
+- [新闻] Visual Studio Code 1.28 发布，大量新特性来袭 https://www.oschina.net/news/100666/vscode-1-28-released
+- [译] 什么是模块化 CSS？ https://juejin.im/post/5bb6c5195188255c9e02e6f3
+- [译] 在webpack中使用prefetch/preload https://www.zcfy.cc/article/link-rel-prefetch-preload-in-webpack
+- [经验分享] Vue中的作用域CSS和CSS模块的差异 https://www.w3cplus.com/vue/scoped-styles-vs-css-modules.html
+- [经验分享] 深入探究immutable.js的实现机制（一）https://zhuanlan.zhihu.com/p/44571842
+- [经验分享] 算法系列(5)-快速排序 https://zhuanlan.zhihu.com/p/46189099
+- [资源推荐] vscode 相关资源集合 https://github.com/viatsko/awesome-vscode
+- [类库] Build blazing fast, modern apps and websites with React https://github.com/gatsbyjs/gatsby
+
  ## 早报 @ 2018.10.08
 - [新闻] 重磅！尤雨溪发布Vue 3.0开发路线 https://mp.weixin.qq.com/s/k6OhMNrpagtTmbhkW-tmZg
 - [新闻] Create React App 2.0正式版发布，不再支持 Node 6 https://mp.weixin.qq.com/s/3kKDvrvnUhYdnoz4qmUivg
