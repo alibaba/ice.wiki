@@ -1,6 +1,18 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-10-11
+
+- [文章] 计算机网络知识—(跨域、代理、本地存储) https://juejin.im/post/5bb1cc2af265da0ae5052496
+- [文章] 这三个新特性可能改变JavaScript未来 https://mp.weixin.qq.com/s/z9qke7zrJhJjoc1Sn6YRnA
+- [文章] Next.js 7.0正式发布：重新编译速度提高42％，支持WebAssembly https://mp.weixin.qq.com/s/eImQhwn-zP6hT2EmnWRcmg
+- [文章] Node 流行的框架调查 https://hueniverse.com/on-node-framework-popularity-355fbde5cbe4
+- [新闻] Node.js v10.12.0 发布，带来多项实用更新 https://github.com/nodejs/node/releases/tag/v10.12.0
+- [新闻] 人工智能聊天机器人框架 BotSharp 0.1.0 发布 https://github.com/Oceania2018/BotSharp
+- [新闻] Swift 5.0 Release Process https://swift.org/blog/5-0-release-process/
+- [工具] 对 git 钩子的封装 https://github.com/typicode/husky
+- [学习资料] 30秒内能理解的 JS 代码【精】 https://github.com/30-seconds/30-seconds-of-code
+
 ## 早报 @ 2018.10.10
 
 * Node.js 基金会和 JS 基金会宣布他们正考虑合并 https://medium.com/@nodejs/the-node-js-foundation-and-js-foundation-announce-an-intent-to-merge-a-message-from-the-boards-8a2e4a5cbd2b
