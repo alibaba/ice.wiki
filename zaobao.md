@@ -8,7 +8,7 @@
 - [文章] Array.prototype.reduce 实用指南 https://mp.weixin.qq.com/s/gcYJnZmDQcgFzqpD2YLD2g
 - [文章] JavaScript私有属性要来了，但实现方式惹争议 https://mp.weixin.qq.com/s/2y4-CkxWWGFiaL5ddL_-Hg
 - [经验分享]一篇帮你彻底弄懂NodeJs中的Buffer https://juejin.im/post/5bbc14406fb9a05d3b3388a0
-- [经验分享] 处理 JavaScript 复杂对象：深拷贝、Immutable & Immerhttps://juejin.im/post/5bbad07ce51d450e894e4228
+- [经验分享] 处理 JavaScript 复杂对象：深拷贝、Immutable & Immer https://juejin.im/post/5bbad07ce51d450e894e4228
 
 ## 早报@2018-10-11
 
