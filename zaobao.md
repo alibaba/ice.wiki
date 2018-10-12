@@ -1,6 +1,15 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-10-12
+
+- [新闻] Iceworks 集成可视化搭建产品 ICELAND 开放试用 https://github.com/alibaba/ice/issues/973 
+- [淘宝技术] 淘宝小游戏了解一下？技术引擎让你喜提2000条锦鲤 https://mp.weixin.qq.com/s/5x4G_Db0OZD0vJtiY-Q9uQ
+- [文章] Array.prototype.reduce 实用指南 https://mp.weixin.qq.com/s/gcYJnZmDQcgFzqpD2YLD2g
+- [文章] JavaScript私有属性要来了，但实现方式惹争议 https://mp.weixin.qq.com/s/2y4-CkxWWGFiaL5ddL_-Hg
+- [经验分享]一篇帮你彻底弄懂NodeJs中的Buffer https://juejin.im/post/5bbc14406fb9a05d3b3388a0
+- [经验分享] 处理 JavaScript 复杂对象：深拷贝、Immutable & Immerhttps://juejin.im/post/5bbad07ce51d450e894e4228
+
 ## 早报@2018-10-11
 
 - [文章] 计算机网络知识—(跨域、代理、本地存储) https://juejin.im/post/5bb1cc2af265da0ae5052496
