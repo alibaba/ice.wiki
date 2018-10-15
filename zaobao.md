@@ -1,6 +1,18 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-10-15
+
+- [新闻] Ionic 4.0.0-beta 13 发布，初步支持 Vue https://www.oschina.net/news/100839/ionic-4-0-0-beta-13-released
+- [新闻] Material UI 3.2.1 发布，引入 JSS 缓存，性能提升 10 倍 https://www.oschina.net/news/100835/material-ui-3-2-1-released
+- [新闻] Firefox 意图正式启用 Shadow DOM 和 Custom Elements 特性 https://groups.google.com/forum/#!msg/mozilla.dev.platform/RcanREo7hU0/TCS3Un6aBwAJ
+- [分享] create-react-app 2.0 视频教程 https://egghead.io/lessons/react-add-sass-support-to-create-react-app-2-0
+- [分享] Advanced React https://github.com/wesbos/Advanced-React
+- [分享] 异步解决方案----Promise与Await https://segmentfault.com/a/1190000016675466
+- [分享] React 应用多入口 配置 && 实践总结 https://segmentfault.com/a/1190000016668274
+- [分享] 深拷贝的探索 https://segmentfault.com/a/1190000016672263
+- [分享] Web Component：过去、现在和未来 https://tech.youzan.com/web-component/
+
 ## 早报@2018-10-12
 
 - [新闻] Iceworks 集成可视化搭建产品 ICELAND 开放试用 https://github.com/alibaba/ice/issues/973 
