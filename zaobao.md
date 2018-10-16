@@ -1,6 +1,18 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-10-16
+
+* [分享] Walt：尝试把 JS 代码编译成 WebAssembly https://github.com/ballercat/walt
+* [分享] HTTPS 协议图解，非常形象，每一个字节的含义都有讲到  https://tls.ulfheim.net/
+* [分享] flutter 写桌面应用 https://github.com/Drakirus/go-flutter-desktop-embedder
+* [分享] 简单有效的多标准中文分词 https://github.com/hankcs/multi-criteria-cws
+* [分享] 精准操控的滚动体验，浅谈新标准 Scroll Snap https://juejin.im/post/5ba079e86fb9a05d1227fddb
+* [工具] Javascript 执行可视化工具，可以自定义运行速率 https://tylermcginnis.com/javascript-visualizer/
+* [工具] Marp：基于 Electron & Markdown 的幻灯片写作软件 https://github.com/yhatt/marp/
+* [工具] 一个不错的 chrome 插件，在线 IDE 非常适合日常学习中随时随地实战练手 https://webmakerapp.com/
+
+
 ## 早报@2018-10-15
 
 - [新闻] Ionic 4.0.0-beta 13 发布，初步支持 Vue https://www.oschina.net/news/100839/ionic-4-0-0-beta-13-released
