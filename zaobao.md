@@ -1,6 +1,19 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-10-17
+
+- [开源库] WorkerDOM 用于在 Worker 中提供 DOM API 的支持 https://github.com/ampproject/worker-dom
+- [开源库] baffle.js 用于实现文本模糊效果的 JavaScript 库 https://github.com/camwiegert/baffle
+- [开源库] react-copy-write：Immutable state with a mutable API https://github.com/aweary/react-copy-write
+- [分享] 面向体验的重构优化 https://zhuanlan.zhihu.com/p/44203056
+- [分享] Calls between JavaScript and WebAssembly are finally fast https://hacks.mozilla.org/2018/10/calls-between-javascript-and-webassembly-are-finally-fast-%F0%9F%8E%89/
+- [分享] Serverless 平台的下一步 https://zhuanlan.zhihu.com/p/45490300
+- [分享] 前端安全系列之二：如何防止CSRF攻击 https://tech.meituan.com/fe_security_csrf.html
+- [分享] 精致化的微前端开发之旅 https://zhuanlan.zhihu.com/p/46284079
+
+
+
 ## 早报@2018-10-16
 
 * [分享] Walt：尝试把 JS 代码编译成 WebAssembly https://github.com/ballercat/walt
