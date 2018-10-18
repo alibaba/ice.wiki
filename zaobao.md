@@ -8,7 +8,7 @@
 - [新闻] Redis 5.0 正式发布 https://github.com/antirez/redis/releases/tag/5.0.0
 - [文章] 一步步解决 react 性能问题 https://logrocket-blog.ghost.io/death-by-a-thousand-cuts-a-checklist-for-eliminating-common-react-performance-issues/
 - [文章] 如何编写 Typescript 声明文件 https://segmentfault.com/a/1190000016684583
-- [开源库] 使用 Electron 编写的 Windows 92 系统了解一下 https://github.com/felixrieseberg/windows95
+- [开源库] 使用 Electron 编写的 Windows 95 系统了解一下 https://github.com/felixrieseberg/windows95
 - [开源库] 每个 JavaScript 开发者应该知道的 33 个概念 https://github.com/leonardomso/33-js-concepts
 
 ## 早报@2018-10-17
