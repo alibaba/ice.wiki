@@ -1,6 +1,16 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-10-18
+
+- [新闻] 腾讯开源框架 Omi 更新，全面拥抱 Web Components  https://github.com/Tencent/omi
+- [新闻] webpack 4.21.0 发布 https://github.com/webpack/webpack/releases
+- [新闻] Redis 5.0 正式发布 https://github.com/antirez/redis/releases/tag/5.0.0
+- [文章] 一步步解决 react 性能问题 https://logrocket-blog.ghost.io/death-by-a-thousand-cuts-a-checklist-for-eliminating-common-react-performance-issues/
+- [文章] 如何编写 Typescript 声明文件 https://segmentfault.com/a/1190000016684583
+- [开源库] 使用 Electron 编写的 Windows 92 系统了解一下 https://github.com/felixrieseberg/windows95
+- [开源库] 每个 JavaScript 开发者应该知道的 33 个概念 https://github.com/leonardomso/33-js-concepts
+
 ## 早报@2018-10-17
 
 - [开源库] WorkerDOM 用于在 Worker 中提供 DOM API 的支持 https://github.com/ampproject/worker-dom
