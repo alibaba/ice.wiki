@@ -1,6 +1,17 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-10-19
+
+- 【新闻】Angular 7.0.0 正式发布，开启 Shadow DOM v1 等诸多新特性 https://github.com/angular/angular/releases
+- 【新闻】GitHub发布改进开发工作流的新工具 http://www.infoq.com/cn/news/2018/10/github-universe-2018-actions
+- 【新闻】Next.js 7.0正式发布：重新编译速度提高42％，支持 WebAssembly  http://www.infoq.com/cn/articles/production-ready-Next.js-7
+- 【新闻】styled-components 发布 4.0，支持 babel macros，ref 和 as 属性 https://github.com/styled-components/styled-components/releases
+- 【新闻】react-router 发布 4.4.0-beta.2，打包出 esm 模块，体积更小 https://github.com/ReactTraining/react-router/releases/tag/v4.4.0-beta.2
+- 【分享】JavaScript 私有属性要来了，但实现方式惹争议 http://www.infoq.com/cn/news/2018/10/js-private-attribute-implement
+- 【分享】展望 React 17，回顾 React 往事 https://zhuanlan.zhihu.com/p/40160380
+- 【分享】IMWeb Conf2018 Native跨端融合总结 https://juejin.im/post/5bc5ae226fb9a05cfe489b6c
+
 ## 早报@2018-10-18
 
 - [新闻] 腾讯开源框架 Omi 更新，全面拥抱 Web Components  https://github.com/Tencent/omi
