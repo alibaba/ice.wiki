@@ -1,6 +1,17 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-10-22
+
+- [新闻] Visual Studio 公布 2019 第一季度路线图，有你期待的吗 https://docs.microsoft.com/zh-cn/visualstudio/productinfo/vs-roadmap
+- [新闻] 小米将开源自研智能SQL优化与改写工具 https://github.com/XiaoMi/soar
+- [新闻] Chrome 70正式版发布：Windows端将支持PWA https://mp.weixin.qq.com/s/2U_M3bRBDrSe0d5N7dyngA
+- [文章] JavaScript 开发者应懂的 33 个概念 https://github.com/leonardomso/33-js-concepts
+- [文章] Mozilla是如何提升JS和WASM之间的调用速度的? https://mp.weixin.qq.com/s/OBh1vzOtCIUL3jIDsjBVzg
+- [分享] Cat Chen谈前端职业生涯重要的几个阶段 https://mp.weixin.qq.com/s/HrDLBpoJqKAU7JW8v6s_5Q
+- [分享] JavaScript 多线程编程 https://juejin.im/post/5bcc1887f265da0aff177227
+- [开源库] 一个 React & styled-components 应用程序模板  https://github.com/xxczaki/styled-react-boilerplate
+
 ## 早报@2018-10-19
 
 - 【新闻】Angular 7.0.0 正式发布，开启 Shadow DOM v1 等诸多新特性 https://github.com/angular/angular/releases
