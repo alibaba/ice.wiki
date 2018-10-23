@@ -1,6 +1,16 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-10-23
+
+- 【新闻】vue-element-admin 3.9.2 发布，后台集成解决方案 https://www.oschina.net/news/101067/vue-element-admin-3-9-2-released
+- 【分享】Advanced Logging  https://wallabyjs.com/docs/intro/advanced-logging.html
+- 【分享】如何创建高性能、可扩展的Node.js应用？https://mp.weixin.qq.com/s/RvJDPw2Z_RD66Tuike7mIg
+- 【分享】浏览器内部揭秘 https://github.com/xitu/gold-miner/blob/master/TODO1/inside-browser-part4.md
+- 【分享】JavaScript 模块化解析 https://juejin.im/post/5bcd76516fb9a05d035c151c
+- 【分享】当初要是看了这篇，React高阶组件早会了 https://mp.weixin.qq.com/s/_zQZ4Gg9WIG-3byL_p13QA
+- 【开源库】 React UI Framework https://github.com/segmentio/evergreen
+
 ## 早报@2018-10-22
 
 - [新闻] Visual Studio 公布 2019 第一季度路线图，有你期待的吗 https://docs.microsoft.com/zh-cn/visualstudio/productinfo/vs-roadmap
