@@ -1,6 +1,16 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-10-24
+
+- [新闻] React 发布 16.6，类似 React.PureComponent 的 React.memo()，支持 Suspense 按需加载 的 React.lazy()，class component 里支持 .contextType 等，https://reactjs.org/blog/2018/10/23/react-v-16-6.html
+- [新闻] Node.js v11.0.0 正式发布！ https://nodejs.org/en/blog/release/v11.0.0/
+- [新闻] Mozilla 发布 Firefox 63 正式版 —— 关键字“隐私保护”  https://www.mozilla.org/en-US/firefox/63.0/releasenotes/
+- [分享]【译】提高React开发效率的5个工具 https://juejin.im/post/5bceaa9c6fb9a05cf230361e
+- [分享] 你知道CSS实现水平垂直居中的第10种方式吗？ https://mp.weixin.qq.com/s/uTnMr4lv_Hrlt2TH9A01gA
+- [分享] ES6 系列之我们来聊聊 Async https://juejin.im/post/5bcf3e3f6fb9a05cd53b3e3d
+- [类库] 在浏览器里使用 fs，https://github.com/suchipi/fs-remote
+
 ## 早报@2018-10-23
 
 - 【新闻】vue-element-admin 3.9.2 发布，后台集成解决方案 https://www.oschina.net/news/101067/vue-element-admin-3-9-2-released
