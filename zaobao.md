@@ -1,6 +1,13 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-10-25
+
+- [新闻] 【译】React 发布 16.6，类似 React.PureComponent 的 React.memo()，支持 Suspense 按需加载 的 React.lazy()，class component 里支持 .contextType 等 https://mp.weixin.qq.com/s/G-Kdkj9-DMBLAQNPXDJa9A
+- [类库] 演示 React 16.6 新特性的 Demo，https://github.com/sergiodxa/react-lazy-memo
+- [新闻]【译】Node.js 11 发布，Node 10正式进入LTS https://mp.weixin.qq.com/s/vROpVslfHEJwbLwp5DEDtg
+- [分享] 在Vue中如何使用axios请求拦截 https://segmentfault.com/a/1190000016787376
+
 ## 早报@2018-10-24
 
 - [新闻] React 发布 16.6，类似 React.PureComponent 的 React.memo()，支持 Suspense 按需加载 的 React.lazy()，class component 里支持 .contextType 等，https://reactjs.org/blog/2018/10/23/react-v-16-6.html
