@@ -1,6 +1,16 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-10-29
+
+- [新闻] Chrome 70 已发布 https://developers.google.com/web/updates/2018/10/nic70
+- [新闻] React.js 会议视频列表，包含了最新 react 2018 的视频 https://www.reactjsvideos.com/#/search
+- [新闻] 第二届 VueConf https://vueconf.cn/
+- [类库] 基于 React 16.7 的一些有用的钩子，目前还只是实验性功能，可以关注，不推荐在生产环境使用 https://github.com/kitze/react-hanger
+- [类库] 类似 react hook 的 vue 实现  https://github.com/yyx990803/vue-hooks
+- [类库]  Web API's turned into React Hooks and Suspense-friendly React components https://github.com/palmerhq/the-platform
+
+
 ## 早报@2018-10-26
 
 - [新闻] React v16.7 "Hooks" - What to Expect https://zhuanlan.zhihu.com/p/47684983
