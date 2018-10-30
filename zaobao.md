@@ -1,6 +1,17 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-10-30
+
+- [新闻] TypeScript 3.1.4 发布 https://github.com/Microsoft/TypeScript/releases/tag/v3.1.4
+- [分享] react fiber 介绍 https://juejin.im/post/5bd55ecc6fb9a05cdd2d5113
+- [分享] 盘点 React 16.0 ~ 16.5 主要更新及其应用  https://zhuanlan.zhihu.com/p/44452592
+- [分享] 2018年最佳JavaScript数据可视化和图表库 https://www.codewall.co.uk/the-best-javascript-data-visualization-charting-libraries/
+- [分享] snabbdom 源码阅读 https://github.com/linrui1994/note/blob/master/2018-08-16__snabbdom%E9%98%85%E8%AF%BB.md
+- [类库] react-conf-2018 https://github.com/ryanflorence/react-conf-2018
+- [类库] react hooks 资源：awesome-react-hooks https://github.com/rehooks/awesome-react-hooks
+- [书籍] JavaScript 模块化的免费书 https://mjavascript.com/
+
 ## 早报@2018-10-29
 
 - [新闻] Chrome 70 已发布 https://developers.google.com/web/updates/2018/10/nic70
