@@ -1,6 +1,17 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-10-31
+
+- [新闻] create-react-app 发布 v2.1.0，支持 typescript https://github.com/facebook/create-react-app/releases/tag/v2.1.0
+- [分享] Dan 写的有关 React Hooks 文章 https://medium.com/@dan_abramov/making-sense-of-react-hooks-fdbde8803889
+- [分享] 精读《谈谈 Web Workers》https://github.com/dt-fe/weekly/issues/108
+- [分享] util.promisify 了解一下 https://segmentfault.com/a/1190000016720505
+- [类库] React's Hooks API implemented for web components  https://github.com/matthewp/haunted
+- [类库] git commit message emoji 使用指南 https://github.com/liuchengxu/git-commit-emoji-cn
+- [类库] nativefier 把任意一个网站变成桌面应用 https://github.com/jiahaog/nativefier
+
+
 ## 早报@2018-10-30
 
 - [新闻] TypeScript 3.1.4 发布 https://github.com/Microsoft/TypeScript/releases/tag/v3.1.4
