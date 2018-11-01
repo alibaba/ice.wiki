@@ -1,6 +1,18 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-11-01
+
+- [类库] 微信小程序解决方案 - 1KB javascript 覆盖状态管理、跨页通讯、插件开发和云数据库开发 https://github.com/Tencent/westore
+- [类库] vue-promised https://github.com/posva/vue-promised
+- [类库]  An immutable library to create, calculate and format money https://github.com/sarahdayan/dinero.js
+- [类库] 异步 JavaScript 手册和教程 https://github.com/frontarm/async-javascript-cheatsheet
+- [分享] React 中同构（SSR）原理脉络梳理 https://www.yuque.com/es2049/blog/zy0eq0
+- [分享] 微内核架构在大型前端系统中的应用 https://segmentfault.com/a/1190000016862735
+- [分享] 基于weex的有赞无线开发框架 https://tech.youzan.com/youzan-weex-framework-introduction/
+- [教程] Complete Intro to React v4 https://frontendmasters.com/courses/complete-react-v4/
+
+
 ## 早报@2018-10-31
 
 - [新闻] create-react-app 发布 v2.1.0，支持 typescript https://github.com/facebook/create-react-app/releases/tag/v2.1.0
