@@ -45,7 +45,7 @@
 
 ## 4. Create React App 模板和 Koa2 项目描述模板类型
 
-`package.json` 文件增加 `templateType` 字段描述模板类型
+`package.json` 文件增加 `templateType` 字段描述模板类型，示例如下：
 
 ```js
 // Create React App
