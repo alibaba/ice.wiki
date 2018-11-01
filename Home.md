@@ -58,9 +58,8 @@
 - [查看所有早报](zaobao)
 
 ## 历史文档
-  - [IceFormBinder 0.x](IceFormBinder 0.x)
+  - [IceFormBinder 0.x](IceFormBinder-0.x)
 
-## ice-scripts 版本更新记录
 
 ## Iceworks 版本更新记录
 - [2.7.0](2.7.0)
