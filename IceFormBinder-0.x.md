@@ -7,12 +7,49 @@ chinese: ICE 表单粘合剂
 
 ---
 
-ICE 表单数据获取方案。
+## 1.x 更新说明
+
+
+1. 新增 validateFields  API 替代之前的 validateAll ，通过参数支持检验整个或者单个表单域的场景
+
+```
+Plain Text
+his.ref.form.validateFields((errors, values) => {
+  // ...
+});
+
+
+this.ref.form.validateFields(['field1', 'field2'], (errors, values) => {
+  // ...
+});
+```
+
+2. 废弃 valueTransformer 新增 setFieldValue  属性 ，用于设置单个表单域的值
+3. 废弃 valueFormatter 新增 getFieldValue 属性，用于获取单个表单域的值
+4. 新增 valuePropName 属性
+
+```
+<FormBinder 
+   name="switch"
+   valuePropName="checked"  // Switch 接收的属性是 `checked`
+   setFieldValue={(selected) => { return selected === 1 }}  // 转换为 boolean 传给 switch
+   getFieldValue={(checked) => { return checked ? 1 : 0 }}  // 返回值转换为 number 给表单值
+>
+   <Switch size="small" />
+</FormBinder>
+```
+
+5. 新增 enableScrollErrorField 属性，用于全局校验时，是否开启滚动到报错表单位置
+6. 新增 scrollErrorFieldTopOffset 属性，用于全局校验滚动到报错位置时，距离顶部的偏移值（适用于头部 fixed 的场景）
+7. 去掉 FormBinderWrapper 下必须是 React.Children.only() 的设计
+8. 所有校验规则统一到 FormBinder 上进行校验
+9. 废弃原有的所有示例，新增 8 个示例 DEMO
+10. 重写梳理使用文档
 
 ## 安装和升级
 
 ```bash
-npm install @icedesign/form-binder
+npm install @icedesign/form-binder -S
 ```
 
 ## 实现方案
