@@ -42,3 +42,18 @@
   }
 }
 ```
+
+## 4. Create React App 模板和 Koa2 项目描述模板类型
+
+```js
+// Create React App
+{
+  "templateType": "react"
+}
+```
+```js
+// Koa2 project
+{
+  "templateType": "Koa"
+}
+```
