@@ -4,6 +4,7 @@ title: FormBinder
 category: Components
 
 chinese: ICE 表单粘合剂
+
 ---
 
 ICE 表单数据获取方案。
