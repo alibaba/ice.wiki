@@ -194,3 +194,50 @@ return (
 
 双向绑定协议指的是组件接收 `value` 和  `onChange` 两个参数，其用户输入值由 value 提供，当用户操作组件导致数据变更，组件会调用 `onChange` 并把新的 `value` 作为第一个参数抛出。React 社区的大多数组件都遵守这个设计，如 `@icedesign/base` 的 `Input`, `Select`, `Checkbox` 等，如果你希望你的表单类组件能够接入 FormBinder ，请务必遵守这个协议。
 
+
+## 1.x 更新说明
+
+
+```
+// 更新到 1.x
+npm install @icedesign/form-binder@latest -S
+```
+
+
+1. 新增 validateFields  API 替代之前的 validateAll ，通过参数支持检验整个或者单个表单域的场景
+
+```
+Plain Text
+his.ref.form.validateFields((errors, values) => {
+  // ...
+});
+
+
+this.ref.form.validateFields(['field1', 'field2'], (errors, values) => {
+  // ...
+});
+```
+
+2. 废弃 valueTransformer 新增 setFieldValue  属性 ，用于设置单个表单域的值
+3. 废弃 valueFormatter 新增 getFieldValue 属性，用于获取单个表单域的值
+4. 新增 valuePropName 属性
+
+```
+<FormBinder 
+   name="switch"
+   valuePropName="checked"  // Switch 接收的属性是 `checked`
+   setFieldValue={(selected) => { return selected === 1 }}  // 转换为 boolean 传给 switch
+   getFieldValue={(checked) => { return checked ? 1 : 0 }}  // 返回值转换为 number 给表单值
+>
+   <Switch size="small" />
+</FormBinder>
+```
+
+5. 新增 enableScrollErrorField 属性，用于全局校验时，是否开启滚动到报错表单位置
+6. 新增 scrollErrorFieldTopOffset 属性，用于全局校验滚动到报错位置时，距离顶部的偏移值（适用于头部 fixed 的场景）
+7. 去掉 FormBinderWrapper 下必须是 React.Children.only() 的设计
+8. 所有校验规则统一到 FormBinder 上进行校验
+9. 废弃原有的所有示例，新增 8 个示例 DEMO
+10. 重写梳理使用文档
+
+
