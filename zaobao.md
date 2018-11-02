@@ -1,6 +1,17 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-11-02
+
+- [新闻] TypeScript 3.1.6 发布 https://github.com/Microsoft/TypeScript/releases
+- [新闻] Rocket 0.4 RC 发布，迄今最大更新版本，Rocket是Rust的Web框架 https://github.com/SergioBenitez/Rocket
+- [分享] 对React Hooks的一些思考 https://zhuanlan.zhihu.com/p/48264713
+- [分享] vue组件通信全揭秘(共7章) https://juejin.im/post/5bd97e7c6fb9a022852a71cf
+- [分享] Atag - Web Components 最佳实践 http://taobaofed.org/blog/2018/10/31/a-tag/
+- [分享] 小程序的全栈开发新时代 https://segmentfault.com/a/1190000016847332
+- [类库] clean_logs 了解一下 https://github.com/pgiani/clean_logs
+- [类库] Javascript audio library for the modern web https://github.com/goldfire/howler.js
+
 ## 早报@2018-11-01
 
 - [类库] 微信小程序解决方案 - 1KB javascript 覆盖状态管理、跨页通讯、插件开发和云数据库开发 https://github.com/Tencent/westore
