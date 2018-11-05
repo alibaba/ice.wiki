@@ -1,6 +1,17 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-11-05
+
+- [新闻] yarn 1.12.1 已切到 stable tag https://github.com/yarnpkg/yarn/releases/tag/v1.12.1
+- [新闻] Storybook 4.0: The UI Component Workshop  https://github.com/storybooks/storybook/releases
+- [观点] 如何评价 React v16.7.0-alpha 提出的 Hooks API https://www.zhihu.com/question/300049718/answer/518641446
+- [分享] Use the React Profiler for Performance https://scotch.io/tutorials/use-the-react-profiler-for-performance
+- [分享] 在Chrome 70中体验WebAssembly线程 https://mp.weixin.qq.com/s/6nbMHFdRW_BwqQFVQtYUbg
+- [分享] 深入理解 NaN https://tech.youzan.com/nan-in-js/
+- [分享] 如何成为一位优秀的前端工程师 https://mp.weixin.qq.com/s/FEg9eZqDcHFo-tUmLr2xxg
+- [类库] React Final Form Hooks https://github.com/final-form/react-final-form-hooks
+
 ## 早报@2018-11-02
 
 - [新闻] TypeScript 3.1.6 发布 https://github.com/Microsoft/TypeScript/releases
