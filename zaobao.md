@@ -1,6 +1,17 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-11-06
+
+- [新闻] Webpack 4.25.1 发布，主要对 4.25.0 版本进行修复 https://github.com/webpack/webpack/releases
+- [新闻] Material UI 3.4.0 发布，更新较多 https://github.com/mui-org/material-ui/releases/tag/v3.4.0
+- [新闻] D2 前端技术论坛，阿里前端委员会主席、 TC39成员、Babel 核心成员、Facebook 前端各路大咖出席 http://d2forum.alibaba-inc.com
+- [分享] 阅读源码后，来讲讲React Hooks是怎么实现的 https://juejin.im/post/5bdfc1c4e51d4539f4178e1f
+- [分享] 译 React hooks: 不是魔法，只是数组 https://zhuanlan.zhihu.com/p/48293710
+- [分享] ES8 特性 https://juejin.im/entry/5be0d229e51d4520fe640450
+- [类库] redbird：node 反向代理 https://github.com/OptimalBits/redbird
+- [类库] ervy： 终端图表 https://github.com/chunqiuyiyu/ervy
+
 ## 早报@2018-11-05
 
 - [新闻] yarn 1.12.1 已切到 stable tag https://github.com/yarnpkg/yarn/releases/tag/v1.12.1
