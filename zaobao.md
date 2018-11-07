@@ -1,6 +1,17 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-11-07
+
+- [新闻] Taro 发布 1.1，支持百度和支付宝小程序 https://juejin.im/post/5be179b9f265da613d7b89ec
+- [新闻] 去哪儿小程序娜娜奇全面支持微信/百度/支付宝小程序与快应用 https://zhuanlan.zhihu.com/p/48743964
+- [新闻] V8 v7.1 发布 https://v8.js.cn/blog/v8-release-71/
+- [分享] Netflix Web 性能优化，值得学习 https://medium.com/dev-channel/a-netflix-web-performance-case-study-c0bcde26a9d9
+- [分享] 理解 React Hooks https://zhuanlan.zhihu.com/p/48642850
+- [类库] vuedarkmode，黑色主题很酷 https://github.com/LeCoupa/vuedarkmode
+- [类库] fx 命令行解析 json，交互式 https://github.com/antonmedv/fx
+
+
 ## 早报@2018-11-06
 
 - [新闻] Webpack 4.25.1 发布，主要对 4.25.0 版本进行修复 https://github.com/webpack/webpack/releases
