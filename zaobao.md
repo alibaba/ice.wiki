@@ -1,6 +1,15 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-11-08
+
+* [新闻] Prettier 1.15 正式发布，支持 HTML、Vue 、MDX 和 Angular  https://prettier.io/blog/2018/11/07/1.15.0.html
+* [新闻] React 16.6.1 发布 https://github.com/facebook/react/releases/tag/v16.6.1
+* [新闻] Angular 7.0.3 和 7.1.0-beta.2 发布 https://github.com/angular/angular/releases
+* [分享] JavaScript 开发者 10 种必备 VS Code 扩展 https://juejin.im/entry/5be37703e51d45119b4cf378
+* [分享] ES6 系列之 Babel 是如何编译 Class 的(上) https://github.com/mqyqingfeng/Blog/issues/105
+* [类库] 简单易用的 react 状态状态库 https://github.com/ctrlplusb/easy-peasy
+
 ## 早报@2018-11-07
 
 - [新闻] Taro 发布 1.1，支持百度和支付宝小程序 https://juejin.im/post/5be179b9f265da613d7b89ec
