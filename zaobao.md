@@ -3,6 +3,16 @@
 
 ## 早报@2018-11-08
 
+- [新闻] now 发布 2.0：  https://zeit.co/blog/now-2
+- [新闻] 腾讯分布式机器学习平台 Angel 2.0.0 正式发布：https://github.com/Angel-ML/angel/releases
+- [新闻] uglify-es 不维护，又要切回 uglify-js： https://mobile.twitter.com/dan_abramov/status/1060216917493981184
+- [教程] 关于 npx： https://egghead.io/courses/execute-npm-package-binaries-with-the-npx-package-runner
+- [分享] Flutter免费视频教程： https://juejin.im/post/5be3d54cf265da611d6624d3
+- [分享] Lazy-loading components in React 16.6 https://blog.logrocket.com/lazy-loading-components-in-react-16-6-6cea535c0b52
+- [类库] rawact： babel 插件，把 react 组件转为原生 dom，不需要 react 和 react-dom： https://github.com/sokra/rawact
+
+## 早报@2018-11-08
+
 * [新闻] Prettier 1.15 正式发布，支持 HTML、Vue 、MDX 和 Angular  https://prettier.io/blog/2018/11/07/1.15.0.html
 * [新闻] React 16.6.1 发布 https://github.com/facebook/react/releases/tag/v16.6.1
 * [新闻] Angular 7.0.3 和 7.1.0-beta.2 发布 https://github.com/angular/angular/releases
