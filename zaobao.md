@@ -1,6 +1,17 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-11-12
+
+- [新闻] [G2@3.3 发布](https://www.yuque.com/antv/blog/g2-3.3-release)
+- [新闻] [React Native 的开源路线图](http://facebook.github.io/react-native/blog/2018/11/01/oss-roadmap)
+- [好文] [展望 React 17，回顾 React 往事](https://zhuanlan.zhihu.com/p/40160380)
+- [好文] [精读《React Hooks》](https://juejin.im/post/5be8d3def265da611a476231)
+- [会议] [第一届 2018 ngChina 开发者大会即将举行](https://ng-china.org/)
+- [会议] [第二届互联网架构峰会](https://www.bagevent.com/event/1233659)
+- [仓库] [免费的计算机编程类中文书籍](https://github.com/justjavac/free-programming-books-zh_CN)
+- [仓库] [enquirer：美观、体验出色的命令行提示工具](https://github.com/enquirer/enquirer)
+
 ## 早报@2018-11-09
 
 - [新闻] now 发布 2.0：  https://zeit.co/blog/now-2
