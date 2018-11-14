@@ -1,6 +1,17 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-11-14
+
+- [新闻] [chrome 团队新建了一个网站帮助开发者提升 Web 性能](https://web.dev/)
+- [新闻] [刚刚，吴恩达全新Coursera课程「全民AI」上线！](https://venturebeat.com/2018/11/13/andrew-ng-launches-ai-for-everyone-a-new-coursera-program-aimed-at-business-professionals/)
+- [仓库] [Vue-hooks](https://github.com/yyx990803/vue-hooks)
+- [仓库] [TensorSpace.js -- 神经网络3D可视化框架](https://github.com/tensorspace-team/tensorspace)
+- [好文] [年终回顾，为你汇总一份「前端技术清单」](https://juejin.im/post/5bdfb387e51d452c8e0aa902)
+- [好文] [如何监控网页的卡顿？](https://zhuanlan.zhihu.com/p/39292837)
+- [好文] [如何引导程序员新人按正确的流程开发?](https://www.zhihu.com/question/300762444/answer/529335326)
+- [会议] [Chrome 2018 开发者大会（11.12~11.13）](https://developer.chrome.com/devsummit/)
+
 ## 早报@2018-11-13
 
 - [仓库] [Open MCT：由美国宇航局的 Ames 研究中心开发的数据可视化框架。](https://github.com/nasa/openmct)
