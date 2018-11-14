@@ -3,7 +3,7 @@
 
 ## 早报@2018-11-14
 
-- [新闻] [chrome 团队新建了一个网站帮助开发者提升 Web 性能](https://web.dev/)
+- [新闻] [Chrome 团队新建了一个网站帮助开发者提升 Web 性能](https://web.dev/)
 - [新闻] [刚刚，吴恩达全新Coursera课程「全民AI」上线！](https://venturebeat.com/2018/11/13/andrew-ng-launches-ai-for-everyone-a-new-coursera-program-aimed-at-business-professionals/)
 - [仓库] [Vue-hooks](https://github.com/yyx990803/vue-hooks)
 - [仓库] [TensorSpace.js -- 神经网络3D可视化框架](https://github.com/tensorspace-team/tensorspace)
