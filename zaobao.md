@@ -1,6 +1,16 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-11-15
+
+- [新闻] [Node.js 10 LTS 有哪些新特性？](https://nodesource.com/blog/what-s-new-to-lts-with-the-introduction-of-node-js-10-lts)
+- [好文] [理解 JavaScript 中的高阶函数](https://blog.bitsrc.io/understanding-higher-order-functions-in-javascript-75461803bad)
+- [好文] [HTTP/3 来啦，你还在等什么？赶紧了解一下](https://daniel.haxx.se/blog/2018/11/11/http-3/)
+- [好文] [JavaScript 引擎 V8 的前世今生](https://v8project.blogspot.com/2018/09/10-years.html)
+- [仓库] [squoosh: 一个用于进行图像压缩的 Web 应用程序](https://github.com/GoogleChromeLabs/squoosh)
+- [仓库] [VisBug: 一个让网页可编辑的设计工具，你只需要安装一个 Chrome 扩展程序](https://github.com/GoogleChromeLabs/ProjectVisBug)
+- [仓库] [DnD for React：一个可以实现惊艳交互的拖拽库](https://github.com/atlassian/react-beautiful-dnd)
+
 ## 早报@2018-11-14
 
 - [新闻] [Chrome 团队新建了一个网站帮助开发者提升 Web 性能](https://web.dev/)
