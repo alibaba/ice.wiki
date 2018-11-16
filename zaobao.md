@@ -1,6 +1,17 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-11-16
+
+- [新闻] [AR 协作：远程办公的时候，如何与同事协作？](https://spatial.is/)
+- [新闻] [AI 主播：新华社与搜狗合作，在乌镇的第五届世界互联网大会上，发布了 AI 主播。](https://www.inkstonenews.com/tech/xinhua-and-sogou-show-news-anchors-powered-artificial-intelligence/article/2172460)
+- [好文] [你可能不需要单页应用](https://tinnedfruit.com/articles/create-your-own-dysfunctional-single-page-app.html)
+- [好文] [新人要学习的机器学习十大算法](https://towardsdatascience.com/a-tour-of-the-top-10-algorithms-for-machine-learning-newbies-dde4edffae11?gi=1bf767881a45)
+- [好文] [QR 二维码是怎么生成的？](https://www.nayuki.io/page/creating-a-qr-code-step-by-step)
+- [资源] [符号清单：常用符号的 Unicode 码点、HTML 代码和 HTML 实体写法。](https://www.toptal.com/designers/htmlarrows/)
+- [工具] [draw.io：在线图表制作工具。](https://www.draw.io/)
+- [工具] [FastScan：JS 的敏感词过滤库，浏览器和服务端都可以使用。](https://github.com/pyloque/fastscan)
+
 ## 早报@2018-11-15
 
 - [新闻] [Node.js 10 LTS 有哪些新特性？](https://nodesource.com/blog/what-s-new-to-lts-with-the-introduction-of-node-js-10-lts)
