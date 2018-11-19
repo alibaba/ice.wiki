@@ -2,6 +2,15 @@
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
 ## 早报@2018-11-16
+- [新闻] [谷歌发布 V8 JavaScript 引擎 V7.0 和 V7.1：为 WebAssembly 增加关键特性](https://www.infoq.cn/article/aRZISegmfzGwqyFfK*sh)
+- [分享] [精读《怎么用 React Hooks 造轮子]( https://github.com/dt-fe/weekly/issues/112)
+- [分享] [美团网页首帧优化实践](https://juejin.im/post/5bee7dd4e51d451f5b54cbb4)
+- [分享] [Vue 模板编译原理](https://github.com/berwin/Blog/issues/18)
+- [分享] [深入浅出 - vue变化侦测原理](https://github.com/berwin/Blog/issues/17)
+- [类库] [style2paints：给线稿图上色](https://github.com/lllyasviel/style2paints)
+- [类库] [Rate：一个可视化编程库](https://github.com/retejs/rete)
+
+## 早报@2018-11-16
 
 - [新闻] [AR 协作：远程办公的时候，如何与同事协作？](https://spatial.is/)
 - [新闻] [AI 主播：新华社与搜狗合作，在乌镇的第五届世界互联网大会上，发布了 AI 主播。](https://www.inkstonenews.com/tech/xinhua-and-sogou-show-news-anchors-powered-artificial-intelligence/article/2172460)
