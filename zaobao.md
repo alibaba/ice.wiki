@@ -1,6 +1,15 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-11-20
+
+- [分享] [JDFlutter | 京东技术中台新一代跨平台开发框架](https://mp.weixin.qq.com/s/UhfgfNEdogm7Busr0apAGQ)
+- [分享] [Vue.js 3.0 PPT](https://juejin.im/post/5bed9c31e51d4516f64d528a)
+- [文章] [V8 将为 React hooks 改进数组解构的性能](https://zhuanlan.zhihu.com/p/49077183)
+- [文章] [你不知道的Node.js性能优化](https://zhuanlan.zhihu.com/p/50055740)
+- [文章] [Web 长列表的救星：谷歌推出 Virtual Scroller](https://mp.weixin.qq.com/s/uhqEqoESeBZ13kl6OEc9KQ)
+- [类库] [ProjectVisBug，把任意站点转成 artboard 做可视化拖拽](https://github.com/GoogleChromeLabs/ProjectVisBug)
+
 ## 早报@2018-11-19
 - [新闻] [谷歌发布 V8 JavaScript 引擎 V7.0 和 V7.1：为 WebAssembly 增加关键特性](https://www.infoq.cn/article/aRZISegmfzGwqyFfK*sh)
 - [分享] [精读《怎么用 React Hooks 造轮子]( https://github.com/dt-fe/weekly/issues/112)
