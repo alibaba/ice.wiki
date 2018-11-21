@@ -1,6 +1,16 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-11-21
+
+- [新闻][一年一度的 github 官方统计](https://octoverse.github.com/)
+- [新闻][Node.js v8.13.0 (LTS) 发布](https://github.com/nodejs/node/blob/master/doc/changelogs/CHANGELOG_V8.md#8.13.0)
+- [新闻][JavaScript 如日中天，2018趋势报告](https://juejin.im/post/5bf3c7a551882511a85283f2)
+- [新闻][西安交大提出前端设计图自动转代码新方法](https://mp.weixin.qq.com/s?__biz=MzUxMzcxMzE5Ng==&mid=2247489854&idx=1&sn=4828d5d36c3becdf8b1f46490b5ce708)
+- [文章][Faster async functions and promises](https://v8.dev/blog/fast-async)
+- [类库][imba，面向 web apps 的新编程语言](https://github.com/somebee/imba)
+- [类库][unified，插件化的文本处理工具](https://github.com/unifiedjs/unified)
+
 ## 早报@2018-11-20
 
 - [分享] [JDFlutter | 京东技术中台新一代跨平台开发框架](https://mp.weixin.qq.com/s/UhfgfNEdogm7Busr0apAGQ)
