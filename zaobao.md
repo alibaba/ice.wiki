@@ -3,12 +3,12 @@
 
 ## 早报@2018-11-22
 
--[新闻][全国首套中小学生人工智能教材在沪亮相](https://www.infoq.cn/article/ZX3ONPj_WuaIcrf8ED4j)
--[文章][兄déi，libuv了解一下](https://zhuanlan.zhihu.com/p/50497450)
--[文章][编写自己的 SVG 图标库](https://zhuanlan.zhihu.com/p/49162996)
--[文章][构建时预渲染：网页首帧优化实践](https://tech.meituan.com/first_contentful_paint_practice.html)
--[文章][WEB 前端模块化都有什么？](https://juejin.im/post/5bf4f6515188251a8266038b)
--[类库][nivo 基于 d3.js 实现，将许多常用的数据可视化图表封装为了 react 组件，使用方便。](https://github.com/plouc/nivo)
+- [新闻][全国首套中小学生人工智能教材在沪亮相](https://www.infoq.cn/article/ZX3ONPj_WuaIcrf8ED4j)
+- [文章][兄déi，libuv了解一下](https://zhuanlan.zhihu.com/p/50497450)
+- [文章][编写自己的 SVG 图标库](https://zhuanlan.zhihu.com/p/49162996)
+- [文章][构建时预渲染：网页首帧优化实践](https://tech.meituan.com/first_contentful_paint_practice.html)
+- [文章][WEB 前端模块化都有什么？](https://juejin.im/post/5bf4f6515188251a8266038b)
+- [类库][nivo 基于 d3.js 实现，将许多常用的数据可视化图表封装为了 react 组件，使用方便。](https://github.com/plouc/nivo)
 
 ## 早报@2018-11-21
 
