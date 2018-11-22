@@ -1,6 +1,15 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-11-22
+
+-[新闻][全国首套中小学生人工智能教材在沪亮相](https://www.infoq.cn/article/ZX3ONPj_WuaIcrf8ED4j)
+-[文章][兄déi，libuv了解一下](https://zhuanlan.zhihu.com/p/50497450)
+-[文章][编写自己的 SVG 图标库](https://zhuanlan.zhihu.com/p/49162996)
+-[文章][构建时预渲染：网页首帧优化实践](https://tech.meituan.com/first_contentful_paint_practice.html)
+-[文章][WEB 前端模块化都有什么？](https://juejin.im/post/5bf4f6515188251a8266038b)
+-[类库][nivo 基于 d3.js 实现，将许多常用的数据可视化图表封装为了 react 组件，使用方便。](https://github.com/plouc/nivo)
+
 ## 早报@2018-11-21
 
 - [新闻][一年一度的 github 官方统计](https://octoverse.github.com/)
