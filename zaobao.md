@@ -1,6 +1,16 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-11-23
+
+- [新闻][GitLab 11.5 正式发布，带来 Group Security Dashboard](https://about.gitlab.com/2018/11/22/gitlab-11-5-released/)
+- [新闻][谷歌发布新的 Node.js Web 渲染界面 Carlo](https://www.infoq.cn/article/9DjiY0VW8hJ9ArwGE_L7)
+- [新闻][webstorm 更新 2018.3](https://blog.jetbrains.com/webstorm/2018/11/webstorm-2018-3/)
+- [文章][一篇看懂 React Hooks](https://zhuanlan.zhihu.com/p/50597236)
+- [分享][前端性能优化和框架](https://segmentfault.com/a/1190000017085881)
+- [类库][A lightweight framework advocating fat reducer with thin actions in Redux](https://github.com/EdStudio/redux-orchestrate)
+- [类库][DoodleMaster: "Don't code your UI, Draw it](https://github.com/karanchahal/DoodleMaster?utm_source=gold_browser_extension)
+
 ## 早报@2018-11-22
 
 - [新闻][全国首套中小学生人工智能教材在沪亮相](https://www.infoq.cn/article/ZX3ONPj_WuaIcrf8ED4j)
