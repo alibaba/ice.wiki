@@ -37,7 +37,7 @@
 ```js
 {
   "scripts": {
-    "start": "custom-cli start",
+    "start": "custom-cli start", // custom-cli指你自己定义的命令行工具
     "build": "custom-cli build"
   }
 }
