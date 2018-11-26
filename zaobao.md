@@ -1,6 +1,17 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-11-26
+
+- [新闻] [尤雨溪分享 Vue 3.0 进展](https://mp.weixin.qq.com/s/W36opjFlnXMD0JJUSQbSlg)
+- [新闻] [2018 年 JavaScript 生态圈调查报告出炉！](https://2018.stateofjs.com/introduction/)
+- [工具] [Webkit 推出新的着色语言 whlsl](https://webkit.org/blog/8482/web-high-level-shading-language/)
+- [好文] [排版入门：介绍排版的基本知识](https://www.invisionapp.com/inside-design/typography-tips/)
+- [好文] [CSS前景背景自动配色技术简介](https://www.zhangxinxu.com/wordpress/2018/11/css-background-color-font-auto-match/)
+- [仓库] [ml5.js：一个基于 TensorFlow.js 的机器学习封装库](https://ml5js.org/)
+- [仓库] [Howler.js：用于现代 Web 的音频库](https://www.infoq.com/news/2018/11/howlerjs-audio-modern-web)
+- [有趣] [NPM生态报告，React 和 Vue 的差距？](https://juejin.im/post/5bfa5a4ce51d451cf6158b38)
+
 ## 早报@2018-11-23
 
 - [新闻][GitLab 11.5 正式发布，带来 Group Security Dashboard](https://about.gitlab.com/2018/11/22/gitlab-11-5-released/)
