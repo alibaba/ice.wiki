@@ -1,6 +1,16 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-11-27
+
+- [好文] [SVG vs Image, SVG vs Iconfont](https://aotu.io/notes/2018/11/23/SVG_vs_Image_vs_iconfont/index.html)
+- [好文] [2019年前端面试都聊啥？一起来看看](https://mp.weixin.qq.com/s/e-IC588SZPJK2QRBm3KuHA)
+- [好文] [Google Photos Web UI 完善之旅](https://zhuanlan.zhihu.com/p/50280008)
+- [新闻] [Node.js - November 2018 Security Releases](https://nodejs.org/en/blog/vulnerability/november-2018-security-releases/)
+- [仓库] [LearnGitBranching: An interactive git visualization to challenge and educate!](https://github.com/pcottle/learnGitBranching)
+- [仓库] [eDEX-UI: A science fiction terminal emulator designed for large touchscreens that runs on all major OSs.](https://github.com/GitSquared/edex-ui)
+- [趣味] [Writing a Frontend Web Framework with WebAssembly And Go](https://tutorialedge.net/golang/writing-frontend-web-framework-webassembly-go/)
+
 ## 早报@2018-11-26
 
 - [新闻] [尤雨溪分享 Vue 3.0 进展](https://mp.weixin.qq.com/s/W36opjFlnXMD0JJUSQbSlg)
