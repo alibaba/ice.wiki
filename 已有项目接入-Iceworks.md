@@ -56,6 +56,6 @@
 ```js
 // Koa2 project
 {
-  "templateType": "Koa"
+  "templateType": "koa"
 }
 ```
