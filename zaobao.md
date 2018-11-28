@@ -1,6 +1,15 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-11-28
+
+- [好文] [前端架构杂思录：议 Function Component 与 Hooks](http://taobaofed.org/blog/2018/11/27/hooks-and-function-component/)
+- [好文] [你可能需要的一本前端小册：Vue 项目构建与开发入门](https://juejin.im/post/5bfb3da25188251a82660fed)
+- [新闻] [月下载量千万的 npm 包被黑客篡改，Vue 开发者可能正在遭受攻击](https://juejin.im/entry/5bfcaa4ff265da61141c49a3)
+- [趣味] [你知道为什么 Facebook 的 API 以一个循环作为开头吗？](https://www.infoq.cn/article/amG8alwLDGBXsoc_vyNs)
+- [仓库] [ncc: Node.js Compiler Collection](https://github.com/zeit/ncc)
+- [仓库] [progress-estimator: Logs a progress bar and estimation for how long a Promise will take to complete](https://github.com/bvaughn/progress-estimator)
+
 ## 早报@2018-11-27
 
 - [好文] [SVG vs Image, SVG vs Iconfont](https://aotu.io/notes/2018/11/23/SVG_vs_Image_vs_iconfont/index.html)
