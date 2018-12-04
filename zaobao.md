@@ -1,6 +1,16 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 早报@2018-12-04
+
+- [新闻][TypeScript 3.2 ](https://blogs.msdn.microsoft.com/typescript/2018/11/29/announcing-typescript-3-2/)
+- [新闻][ babel 发布 7.2，更智能的 Pipeline proposal](https://github.com/sorrycc/zaobao/issues/102)
+- [新闻][autoprefixer 发布 9.4，支持 css grid](https://github.com/postcss/autoprefixer/releases/tag/9.4.0)
+- [分享][Dan 的个人博客，可以关注一波](https://github.com/gaearon/overreacted.io)
+- [分享][How Does React Tell a Class from a Function](https://github.com/sorrycc/zaobao/issues/102)
+- [类库][Retoggle 是一个基于 React Hooks 的脑洞：把一个元素中可以定制的变量，用 React Hooks 抽取出来做成表单组件](https://github.com/Raathigesh/retoggle)
+
+
 ## 早报@2018-11-28
 
 - [好文] [前端架构杂思录：议 Function Component 与 Hooks](http://taobaofed.org/blog/2018/11/27/hooks-and-function-component/)
