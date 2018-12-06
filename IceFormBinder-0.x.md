@@ -236,7 +236,8 @@ this.ref.form.validateFields(['field1', 'field2'], (errors, values) => {
 5. 新增 enableScrollErrorField 属性，用于全局校验时，是否开启滚动到报错表单位置
 6. 新增 scrollErrorFieldTopOffset 属性，用于全局校验滚动到报错位置时，距离顶部的偏移值（适用于头部 fixed 的场景）
 7. 所有校验规则统一到 FormBinder 上进行校验
-8. 废弃原有的所有示例，新增 8 个示例 DEMO
-9. 重写梳理使用文档
+8. FormBinderWrapper 不在需要指定一个唯一的子节点
+9. 废弃原有的所有示例，新增 8 个示例 DEMO
+10. 重写梳理使用文档
 
 
