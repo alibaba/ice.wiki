@@ -43,12 +43,12 @@
 }
 ```
 
-## 4. Create React App 模板和 Koa2 项目描述模板类型
+## 4. 部分非基于 icescripts 的 react 模板和 nodejs 模板项目描述模板类型
 
 `package.json` 文件增加 `templateType` 字段描述模板类型，示例如下：
 
 ```js
-// Create React App
+// 非 icescripts 调试的 react 模板
 {
   "templateType": "react"
 }
@@ -57,5 +57,11 @@
 // Koa2 project
 {
   "templateType": "koa"
+}
+```
+```js
+// midway project
+{
+  "templateType": "midway"
 }
 ```
