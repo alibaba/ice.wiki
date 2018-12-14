@@ -16,7 +16,6 @@
 
 ## Iceworks
 
-- [自定义模板](自定义模板)
 - [自定义页面模板](自定义页面模板)
 - [如何自定义编辑器启动](custom-editor)
 - [模板项目配置文件 scaffoldrc.json](iceworks-scaffoldrc)
