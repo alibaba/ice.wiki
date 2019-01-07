@@ -12,3 +12,12 @@
 
 |  业务组件名称  |  `@icedesign/base`  | `@alife/next` |
 |--------------|---------------------|---------------|
+|balloon-confirm|  0.1.x  | 1.x |
+| container    |    0.1.x | 1.x |
+| data-binder  | 0.1.x    | 1.x |
+| dynamic-icon | 0.1.x    | 0.x |
+| ellipsis     | 0.1.x    | 1.x |
+| ellipsis     | 0.1.x    | 1.x |
+| ellipsis     | 0.1.x    | 1.x |
+| ellipsis     | 0.1.x    | 1.x |
+| ellipsis     | 0.1.x    | 1.x |
