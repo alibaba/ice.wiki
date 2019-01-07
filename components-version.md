@@ -15,13 +15,13 @@
 |balloon-confirm|  0.1.x  | 1.x |
 | container    |    0.1.x | 1.x |
 | data-binder  | 0.1.x    | 1.x |
-| dynamic-icon | 0.1.x    | 0.x |
-| form-binder  | 1.x      | 1.x |
-|foundation-symbol| 0.1.0    | 1.x |
-|img     | 0.1.x    | 1.x |
+|foundation-symbol| 0.1.0 | 1.x |
 |label     | 0.1.x    | 1.x |
 |layout     | 0.1.x    | 1.x |
 |notifacation| 0.2.x    | 1.x |
 |panel     | 0.1.x    | 1.x |
 |qrcode    | 0.1.x    | 1.x |
 |title    | 0.1.x    | 1.x |
+| dynamic-icon | 兼容    | - |
+| form-binder  | 兼容      | - |
+|img           | 兼容   | 1.x |
