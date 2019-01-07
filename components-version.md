@@ -15,7 +15,8 @@
 |balloon-confirm|  0.1.x  | 1.x |
 | container    |    0.1.x | 1.x |
 | data-binder  | 0.1.x    | 1.x |
-|foundation-symbol| 0.1.0 | 1.x |
+|foundation-symbol| 0.1.x | 1.x |
+|ellipsis  | 0.1.x    | 1.x |
 |label     | 0.1.x    | 1.x |
 |layout     | 0.1.x    | 1.x |
 |notifacation| 0.2.x    | 1.x |
