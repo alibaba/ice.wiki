@@ -25,4 +25,4 @@
 |title    | 0.1.x    | 1.x |
 | dynamic-icon | 兼容    | - |
 | form-binder  | 兼容      | - |
-|img           | 兼容   | 1.x |
+|img           | 兼容   | - |
