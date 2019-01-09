@@ -5,7 +5,7 @@
 - `@icedesign/base`: 基础组件 0.x 版本
 - `@alifd/next`: 基础组件 1.x 版本
 
-虽然包名不同，但本质上都是同一份组件体系 [https://github.com/alibaba-fusion/next]，在实际业务里尽量避免两份基础组件的同时使用，这会带来 bundle 过大样式相互影响之类的问题。
+虽然包名不同，但本质上都是同一份组件体系 [next](https://github.com/alibaba-fusion/next)，在实际业务里尽量避免两份基础组件的同时使用，这会带来 bundle 过大样式相互影响之类的问题。
 
 ## 业务组件
 
