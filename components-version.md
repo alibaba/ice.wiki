@@ -11,7 +11,7 @@
 
 如果你的业务里使用的是 `@icedesign/base`，那应当避免同时使用 `@alifd/next`，反之亦然。我们每一个业务组件都基于 `@alifd/next` 做了一次升级，为了避免混用，这里整理不同基础组件对应的业务组件版本：
 
-注意：已升级的组件目前发布在 next tag，等全量升级完成后会转移到 lastest 上，因此目前想安装 1.x 的版本需要执行命令 `npm i @icedesign/container@next`
+注意：已升级的组件目前发布在 next tag，等全量升级完成后会转移到 latest 上，因此目前想安装 1.x 的版本需要执行命令 `npm i @icedesign/container@next`
 
 
 |  业务组件名称  |  `@icedesign/base`  | `@alifd/next` |备注|
