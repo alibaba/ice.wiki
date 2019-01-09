@@ -21,7 +21,7 @@
 | data-binder  | 0.1.x    | 1.x ||
 |ellipsis  | 0.1.x    | 1.x ||
 |label     | 0.1.x    | 1.x ||
-|layout     | 0.1.x    | 1.x ||
+|layout     | 0.1.x    | 1.x | API 有比那更，[MR](https://github.com/alibaba/ice/pull/1281)|
 |notifacation| 0.2.x    | 1.x ||
 |panel     | 0.1.x    | 1.x ||
 |qrcode    | 0.1.x    | 1.x ||
