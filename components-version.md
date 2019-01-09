@@ -7,6 +7,10 @@
 
 虽然包名不同，但本质上都是同一份组件体系 [next](https://github.com/alibaba-fusion/next)，在实际业务里尽量避免两份基础组件的同时使用，这会带来 bundle 过大样式相互影响之类的问题。
 
+## 主题包
+
+@icedesign/skin 替换成 @icedesign/theme
+
 ## 业务组件
 
 如果你的业务里使用的是 `@icedesign/base`，那应当避免同时使用 `@alifd/next`，反之亦然。我们每一个业务组件都基于 `@alifd/next` 做了一次升级，为了避免混用，这里整理不同基础组件对应的业务组件版本：
