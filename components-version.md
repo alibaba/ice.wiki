@@ -56,6 +56,10 @@ class App extends React.Component {
 
 ### 基础组件 0.x -> 1.x 升级指南
 
+- 将依赖 `@icedesign/base` 替换成 `@alife/next`
+- [基础组件 API 变更](https://github.com/alibaba/ice/wiki/base-components-upgrade)
+- 1.x 组件文档：https://fusion.design/component/button
+
 ### 站点组件文档
 
 正在进行中，预计 1.14 支持 0.x/1.x 版本切换
