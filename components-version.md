@@ -95,7 +95,7 @@ class App extends React.Component {
 |panel     | 0.1.x    | 1.x ||
 |qrcode    | 0.1.x    | 1.x ||
 |title    | 0.1.x    | 1.x ||
-|foundation-symbol| 0.1.x | 1.x |不推荐使用|
+|foundation-symbol| 0.1.x | 1.x ||
 |styled-menu| 0.1.x | 1.x |不推荐使用，用 Nav 替换|
 | dynamic-icon | 兼容    | - |
 | form-binder  | 兼容      | - |
