@@ -100,7 +100,7 @@ class App extends React.Component {
 | dynamic-icon | 兼容    | - |
 | form-binder  | 兼容      | - |
 |img           | 兼容   | - |
-|ajax          |        |   | 建议切换到 axios |
+|ajax          |  兼容      |   | 建议切换到 axios |
 |staff-selector|  0.5.x | 1.x | |
 |text-edit|  0.3.x | 1.x | |
 |address       |        |    | 升级中|
