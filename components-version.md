@@ -26,7 +26,7 @@
 首先在项目的入口代码处通过 `ConfigProvider` 将所有组件 jsx 里的 prefix 改掉，prefix 尽量跟文档保持一致使用 `nextfd-`：
 
 ```js
-import { ConfigProvider } from '@alife/next';
+import { ConfigProvider } from '@alifd/next';
 
 class App extends React.Component {
     render() {
@@ -56,7 +56,7 @@ class App extends React.Component {
 
 ### 基础组件 0.x -> 1.x 升级指南
 
-- 将依赖 `@icedesign/base` 替换成 `@alife/next`
+- 将依赖 `@icedesign/base` 替换成 `@alifd/next`
 - [基础组件 API 变更](https://github.com/alibaba/ice/wiki/base-components-upgrade)
 - 1.x 组件文档：https://fusion.design/component/button
 
