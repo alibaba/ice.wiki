@@ -17,7 +17,7 @@
 |styled-menu| 0.1.x | 1.x |不推荐使用，用 Nav 替换|
 | dynamic-icon | 兼容    | - |
 | form-binder  | 兼容      | - |
-|img           | 兼容   | - |
+|img           | 0.1.x  | 1.x |
 |ajax          |  兼容      |   | 建议切换到 axios |
 |staff-selector|  0.5.x | 1.x | |
 |text-edit|  0.3.x | 1.x | |
