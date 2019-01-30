@@ -1,4 +1,4 @@
-# 自定义编辑器
+# Iceworks 自定义编辑器
 
 Iceworks 默认内置了 VSCode、SublimeText、Atom、WebStorm 等，没法覆盖所有用户的编辑器选择。
 
