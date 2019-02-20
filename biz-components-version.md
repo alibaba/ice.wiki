@@ -21,4 +21,6 @@
 |ajax          |  兼容      |   | 建议切换到 axios |
 |staff-selector|  0.5.x | 1.x | |
 |text-edit|  0.3.x | 1.x | |
+|ice-icon| | | 迁移到 foundation-symbol |
+|ice-box-selector|0.5.x|1.x||
 |address       |        |    | 升级中|
