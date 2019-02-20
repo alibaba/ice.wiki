@@ -25,4 +25,5 @@
 |ice-box-selector|0.5.x|1.x||
 |ice-media|0.1.x|1.x||
 |ice-img-space|||迁移至 ice-media|
+|ice-loading|||迁移到基础组件 Loading|
 |address       |        |    | 升级中|
