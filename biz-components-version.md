@@ -23,4 +23,6 @@
 |text-edit|  0.3.x | 1.x | |
 |ice-icon| | | 迁移到 foundation-symbol |
 |ice-box-selector|0.5.x|1.x||
+|ice-media|0.1.x|1.x||
+|ice-img-space|||迁移至 ice-media|
 |address       |        |    | 升级中|
