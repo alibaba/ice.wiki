@@ -23,7 +23,7 @@
 |ice-text-edit|  0.3.x | 1.x | |
 |ice-box-selector|0.5.x|1.x||
 |ice-media|0.1.x|1.x||
-|ice-img-space|进行中||建议迁移至 ice-media，ata 91872 |
+|ice-img-space|0.2.x|1.x|建议迁移至 ice-media，ata 91872 |
 |ice-loading|进行中||建议迁移到基础组件 Loading|
 |ice-address|  进行中      |    ||
 |ice-add-image|  进行中      |    ||
