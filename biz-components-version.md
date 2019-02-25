@@ -1,7 +1,7 @@
 
 # 0.x&1.x 基础组件对应的业务组件版本
 
-|  业务组件名称  |  `@icedesign/base`  | `@alifd/next` |备注|
+|  业务组件名称  |  0.x `@icedesign/base`  | 1.x `@alifd/next` |备注|
 |--------------|---------------------|---------------|----|
 |balloon-confirm|  0.1.x  | 1.x ||
 |container    |    0.1.x | 1.x ||
