@@ -24,13 +24,13 @@
 |ice-box-selector|0.5.x|1.x||
 |ice-media|0.1.x|1.x||
 |ice-img-space|0.2.x|1.x|建议迁移至 ice-media，ata 91872 |
-|ice-loading|进行中||建议迁移到基础组件 Loading|
-|ice-address|  进行中      |    ||
-|ice-add-image|  进行中      |    ||
-|ice-add-item|  进行中      |    ||
-|ice-add-link|  进行中      |    ||
-|ice-add-tag|  进行中      |    ||
-|ice-light-wangwang|  进行中      |    ||
-|ice-bind|  进行中      |    ||
-|ice-cookie|  进行中      |    ||
-|ice-events|  进行中      |    ||
+|ice-loading|0.2.x|进行中|建议迁移到基础组件 Loading|
+|ice-address|  3.x     |  进行中   ||
+|ice-add-image|   1.x   |   进行中   ||
+|ice-add-item|  0.4.1     |    ||
+|ice-add-link|  0.4.0     |  进行中   ||
+|ice-add-tag|   0.2.6   | 进行中     ||
+|ice-light-wangwang|   0.2.0   |  进行中    ||
+|ice-bind|    0.3.0    | 进行中   |建议使用 axios|
+|ice-cookie|       0.1.0 | 进行中   ||
+|ice-events|    0.2.0  | 进行中     ||
