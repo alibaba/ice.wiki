@@ -26,7 +26,7 @@
 |ice-img-space|0.2.x|1.x|建议迁移至 ice-media，ata 91872 |
 |ice-loading|0.2.x|进行中|建议迁移到基础组件 Loading|
 |ice-address|  3.x     |  进行中   ||
-|ice-add-image|   1.x   |   2.x   ||
+|ice-add-image|   1.x   |   2.x   |API 有重大变更，参见 Changelog|
 |ice-add-item|  0.4.1     |    ||
 |ice-add-link|  0.4.0     |  进行中   ||
 |ice-add-tag|   0.2.6   | 进行中     ||
