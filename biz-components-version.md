@@ -4,7 +4,7 @@
 |  业务组件名称  |  0.x `@icedesign/base`  | 1.x `@alifd/next` |备注|
 |--------------|---------------------|---------------|----|
 |balloon-confirm|  0.1.x  | 1.x ||
-|container    |    0.1.x | 1.x ||
+|container    |    0.1.x | 1.x |原 ice-card @icedesign/card|
 |data-binder  | 0.1.x    | 1.x |原 ice-data-binder|
 |ellipsis  | 0.1.x    | 1.x |原 ice-ellipsis|
 |label     | 0.1.x    | 1.x |原 ice-label|
@@ -26,7 +26,7 @@
 |ice-img-space|0.2.x|1.x|建议迁移至 ice-media，ata 91872 |
 |ice-loading|0.2.x|进行中|建议迁移到基础组件 Loading|
 |ice-address|  3.x     |  进行中   ||
-|ice-add-image|   1.x   |   进行中   ||
+|ice-add-image|   1.x   |   2.x   ||
 |ice-add-item|  0.4.1     |    ||
 |ice-add-link|  0.4.0     |  进行中   ||
 |ice-add-tag|   0.2.6   | 进行中     ||
@@ -34,3 +34,4 @@
 |ice-bind|    0.3.0    | 进行中   |建议使用 axios|
 |ice-cookie|       0.1.0 | 进行中   ||
 |ice-events|    0.2.0  | 进行中     ||
+|ice-pop-iframe|   0.2.0|进行中     ||
