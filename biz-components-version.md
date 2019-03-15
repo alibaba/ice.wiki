@@ -30,7 +30,7 @@
 |ice-add-item|  0.4.1     |  1.x  |API 有重大变更，参见 Changelog|
 |ice-add-link|  0.4.0     |  进行中   ||
 |ice-add-tag|   0.2.6   | 进行中     ||
-|ice-anchor-image|1.x|进行中|API 有变更，参见 Changelog|
+|ice-anchor-image|1.x|2.x|API 有变更，参见 Changelog|
 |ice-light-wangwang|   0.2.0   |  进行中    ||
 |ice-bind|    0.3.0    | 进行中   |建议使用 axios|
 |ice-cookie|       0.1.0 | 进行中   ||
