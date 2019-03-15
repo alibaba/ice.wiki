@@ -14,7 +14,7 @@
 |qrcode    | 0.1.x    | 1.x |原 ice-qrcode|
 |title    | 0.1.x    | 1.x |原 ice-title|
 |foundation-symbol| 0.1.x | 1.x |原 ice-icon|
-|styled-menu| 0.1.x | 1.x |不推荐使用，用 Nav 替换|
+|styled-menu| 0.1.x | 1.x |原 ice-menu，不推荐使用，用 Nav 替换|
 | dynamic-icon | 兼容    | - |
 | form-binder  | 兼容      | - |原 ice-form-binder|
 |img           | 0.1.x  | 1.x |原 ice-img|
