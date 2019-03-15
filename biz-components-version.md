@@ -34,5 +34,5 @@
 |ice-light-wangwang|   0.2.0   |  进行中    ||
 |ice-bind|    0.3.0    | 进行中   |建议使用 axios|
 |ice-cookie|       0.1.0 | 进行中   ||
-|ice-events|    0.2.0  | 进行中     ||
+|ice-events|    兼容 |    ||
 |ice-pop-iframe|   0.2.0|进行中     ||
