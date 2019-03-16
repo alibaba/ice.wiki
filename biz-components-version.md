@@ -14,17 +14,17 @@
 |qrcode    | 0.1.x    | 1.x |原 ice-qrcode|
 |title    | 0.1.x    | 1.x |原 ice-title|
 |foundation-symbol| 0.1.x | 1.x |原 ice-icon|
-|styled-menu| 0.1.x | 1.x |原 ice-menu，不推荐使用，用 Nav 替换|
+|styled-menu| 0.1.x | 1.x |原 ice-menu，**建议迁移到**基础组件 Nav/Menu 替换|
 | dynamic-icon | 兼容    | - |
 | form-binder  | 兼容      | - |原 ice-form-binder|
 |img           | 0.1.x  | 1.x |原 ice-img|
-|ice-ajax          |  兼容      |   | 建议切换到 axios |
+|ice-ajax          |  兼容      |   | **建议使用** axios |
 |ice-staff-selector|  0.5.x | 1.x | |
 |ice-text-edit|  0.3.x | 1.x | |
 |ice-box-selector|0.5.x|1.x||
 |ice-media|0.1.x|1.x||
-|ice-img-space|0.2.x|1.x|建议迁移至 ice-media，ata 91872 |
-|ice-loading|兼容||建议迁移到基础组件 Loading|
+|ice-img-space|0.2.x|1.x|**建议迁移**至 ice-media，ata 91872 |
+|ice-loading|兼容||**建议迁移**到基础组件 Loading|
 |ice-address|  3.x     |  进行中   ||
 |ice-add-image|   1.x   |   2.x   |API 有重大变更，参见 Changelog|
 |ice-add-item|  0.4.1     |  1.x  |API 有重大变更，参见 Changelog|
@@ -32,7 +32,7 @@
 |ice-add-tag|   0.2.6   | 1.x   ||
 |ice-anchor-image|1.x|2.x|API 有变更，参见 Changelog|
 |ice-light-wangwang|   0.2.0   |  进行中    ||
-|ice-bind|    0.3.0    | 进行中   |建议使用 axios|
-|ice-cookie|   兼容 |   |建议使用 [cookie](https://www.npmjs.com/package/cookie)|
+|ice-bind|    0.3.0    | 进行中   |**建议使用** [axios](https://github.com/axios/axios)|
+|ice-cookie|   兼容 |   |**建议使用** [cookie](https://www.npmjs.com/package/cookie)|
 |ice-events|    兼容 |    ||
 |ice-pop-iframe|   0.2.0|进行中     ||
