@@ -37,3 +37,4 @@
 |ice-events|    兼容 |    ||
 |ice-pop-iframe|   0.2.0|进行中     ||
 |ice-form| 0.3.x | 进行中 | **建议使用** form-binder 或基础组件 Form |
+|ice-tag-picker|0.3.x|进行中| |
