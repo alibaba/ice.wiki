@@ -36,3 +36,4 @@
 |ice-cookie|   兼容 |   |**建议使用** [cookie](https://www.npmjs.com/package/cookie)|
 |ice-events|    兼容 |    ||
 |ice-pop-iframe|   0.2.0|进行中     ||
+|ice-form| 0.3.x | 进行中 | **建议使用** form-binder 或基础组件 Form |
