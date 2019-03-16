@@ -31,7 +31,7 @@
 |ice-add-link|  0.4.0     |  _进行中_   ||
 |ice-add-tag|   0.2.6   | 1.x   ||
 |ice-anchor-image|1.x|2.x|API 有变更，参见 Changelog|
-|ice-light-wangwang|   0.2.0   |  进行中    ||
+|ice-light-wangwang|   0.2.0   |  _进行中_    ||
 |ice-bind|    0.3.0    | _进行中_   |**建议使用** [axios](https://github.com/axios/axios)|
 |ice-cookie|   兼容 |   |**建议使用** [cookie](https://www.npmjs.com/package/cookie)|
 |ice-events|    兼容 |    ||
