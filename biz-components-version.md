@@ -35,6 +35,6 @@
 |ice-bind|    0.3.0    | _进行中_   |**建议使用** [axios](https://github.com/axios/axios)|
 |ice-cookie|   兼容 |   |**建议使用** [cookie](https://www.npmjs.com/package/cookie)|
 |ice-events|    兼容 |    ||
-|ice-pop-iframe|   0.2.0|_进行中_   ||
+|ice-pop-iframe|   0.2.0| 1.x   ||
 |ice-form| 0.3.x |_进行中_| **建议使用** form-binder 或基础组件 Form |
 |ice-tag-picker|0.3.x|_进行中_| |
