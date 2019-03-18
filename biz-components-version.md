@@ -38,3 +38,4 @@
 |ice-pop-iframe|   0.2.0| 1.x   ||
 |ice-form| 0.3.x |_进行中_| **建议使用** form-binder 或基础组件 Form |
 |ice-tag-picker|0.3.x|_进行中_| |
+|ice-h5-preview|0.2.x|_进行中_| |
