@@ -1,3 +1,4 @@
+# 设置资源加载路径 publicPath
 
 相关 [issue 1670](https://github.com/alibaba/ice/issues/1670)
 
