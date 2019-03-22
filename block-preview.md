@@ -1,6 +1,6 @@
 # 区块预览升级
 
-从 ice-devtools 1.2.x 版本起，原有通过 `ice-devtools start` 启动区块预览的方式，将不在维护，而由 `ice-scripts` 承担起 react 区块的预览逻辑。 这是为了更好扩展除 react 外的其他物料（例如 vue）
+从 ice-devtools 1.2.x 版本起，原有通过 `ice-devtools start` 启动区块预览的方式，将不再维护，而由 `ice-scripts` 承担起 react 区块的预览逻辑。 这是为了更好扩展除 react 外的其他物料（例如 vue）
 
 原有的区块可以通过以下几步来进行升级
 
