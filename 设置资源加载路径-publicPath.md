@@ -1,4 +1,5 @@
 
+相关 [issue 1670](https://github.com/alibaba/ice/issues/1670)
 
 ## Webpack `output.publicPath` 简述
 
