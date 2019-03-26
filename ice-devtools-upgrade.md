@@ -1,10 +1,12 @@
-# 区块预览升级
+# 物料预览&构建 升级
 
-从 ice-devtools 1.2.x 版本起，原有通过 `ice-devtools start` 启动区块预览的方式，将不再维护，而由 `ice-scripts` 承担起 react 区块的预览逻辑。 这是为了更好扩展除 react 外的其他物料（例如 vue）
+从 ice-devtools 1.2.x 版本起，原有通过 `ice-devtools start/build` 启动物料预览及构建的方式，将不再维护，而由 `ice-scripts` 承担起 react 区块的预览逻辑。 这是为了更好扩展除 react 外的其他物料（例如 vue）
+
+## 区块升级
 
 原有的区块可以通过以下几步来进行升级
 
-## 增加 demo 文件
+### 增加 demo 文件
 
 1. 进入区块目录
 
@@ -53,13 +55,14 @@ ReactDOM.render(
 
 ```
 
-## 安装依赖
+### 3.安装依赖
 
 ```bash
-npm install ice-scripts react-dom --save-dev
+npm install react-dom --save-dev
+npm install ice-scripts -g
 ```
 
-## 更新 package.json
+### 4.更新 package.json
 
 修改 package.json 的 `start` 和 `build` 字段如下
 
@@ -72,8 +75,40 @@ npm install ice-scripts react-dom --save-dev
   }
 ```
 
-## 验证
+### 5.验证
 
 执行 `npm start` 进行区块预览
 
 执行 `npm run build` 进行区块构建
+
+## 组件升级
+
+组件可以通过以下几步来进行升级
+
+### 1. 进入组件目录
+
+```bash
+cd blocks/ExampleComponent
+```
+### 2. 更新 package.json
+
+修改 package.json 的 `start` 和 `build` 字段如下
+
+``` json
+  "scripts": {
+    "start": "ice dev",
+    "build": "ice build",
+    "prepublishOnly": "npm run build"
+  }
+```
+### 3. 安装依赖
+
+```bash
+npm install ice-scripts -g
+```
+
+### 4. 验证
+
+执行 `npm start` 进行组件预览
+
+执行 `npm run build` 进行组件构建
