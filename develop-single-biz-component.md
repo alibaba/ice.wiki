@@ -20,27 +20,8 @@ $ ice -V
 // 新建组件文件夹
 $ mkdir my-component & cd my-component
 
-// 初始化业务组件，--type=block 可以初始化区块
-$ idev init --type=component
-
-// 必须输入
-? 组件名(name)：
-
-// 必须输入
-? 中文名(title)：
-
-// 可选
-? version(1.0.0)
-
-// 必须输入
-? 描述(description)：
-
-// 可选
-？分类(categories):
-❯◯ 表格
- ◯ 表单
- ◯ 图表
- ◯ 其他
+// 初始化业务组件，--type=block 可以初始化区块，--template=@icedesign/xxx 可以指定不同的物料模板 npm 包
+$ idev init --type=component 
 ```
 
 根据提示输入对应的组件信息，添加完成后会在当前目录下新增一个组件，进入到该目录下，运行以下命令进行开发 :
@@ -83,7 +64,6 @@ $ npm run start
 ---
 title: Simple Usage
 order: 1
-importStyle: true
 ---
 
 本 Demo 演示一行文字的用法。
