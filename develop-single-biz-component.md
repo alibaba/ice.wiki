@@ -6,11 +6,13 @@ ice-devtools 默认用于开发一套自定义物料体系，包括组件、区�
 
 ```bash
 // 安装
-$ npm install ice-devtools -g
+$ npm install ice-devtools ice-scripts -g
 
 // 检查是否安装成功
-$ ice-devtools -V
+$ idev -V
 => 2.0.0
+$ ice -V
+=> 1.9.0
 ```
 ### 初始化项目
 
@@ -18,12 +20,8 @@ $ ice-devtools -V
 // 新建组件文件夹
 $ mkdir my-component & cd my-component
 
-// 初始化组件
-$ ice-devtools init
-
-// 选择项目类型为组件
-  material （物料）
-❯ component（组件）
+// 初始化业务组件
+$ idev init --type=component
 
 // 必须输入
 ? 组件名(name)：
@@ -49,7 +47,7 @@ $ ice-devtools init
 
 ```plain
 // 启动组件服务
-$ npm start
+$ npm run start
 ```
 
 ### 目录结构
