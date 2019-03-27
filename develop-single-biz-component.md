@@ -100,3 +100,5 @@ ReactDOM.render((
 # 在组件根目录下
 $ npm publish
 ```
+
+如果需要自定义业务组件的脚手架，可以参考这个文档：https://alibaba.github.io/ice/docs/materials/custom-template
