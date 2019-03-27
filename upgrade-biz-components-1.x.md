@@ -31,12 +31,11 @@ tnpm i -g ice-scripts
 
 ### 升级 React 15 -> 16
 
-package.json 
+package.json（src 依赖了 react-dom 的话这里加下 react-dom）
 
 ```json
 "peerDependencies": {
   "react": "^16.5.0"
-  // src 依赖了 react-dom 的话这里加下 react-dom
 },
 "devDependencies": {
   "react": "^16.5.0",
@@ -48,7 +47,7 @@ package.json
 
 增加 stylePath 字段：
 
-```json
+```diff
 {
    "main": "lib/index.js",
 +  "stylePath": "style.js"
