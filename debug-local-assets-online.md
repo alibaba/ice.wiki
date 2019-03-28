@@ -22,7 +22,7 @@
 // package.json
 {
   "scripts": {
-    "start": "ice-scripts dev --https"
+    "start": "ice dev --https"
   }
 }
 ```
