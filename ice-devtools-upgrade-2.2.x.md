@@ -6,17 +6,13 @@
 
 原有的区块可以通过以下几步来进行升级
 
-### 增加 demo 文件
-
-1. 进入区块目录
+### 1. 增加 demo 文件
 
 ```bash
 cd blocks/ExampleBlock
+mkdir demo
+touch index.html index.js
 ```
-
-2. 新增 demo 文件夹
-
-3. 在 demo 目录下，新增文件： `index.html` 和 `index.js`
 
 `index.html` 文件初始内容为：
 
@@ -55,14 +51,14 @@ ReactDOM.render(
 
 ```
 
-### 3.安装依赖
+### 2. 安装依赖
 
 ```bash
 npm install react-dom --save-dev
 npm install ice-scripts -g
 ```
 
-### 4.更新 package.json
+### 3. 更新 package.json
 
 修改 package.json 的 `start` 和 `build` 字段如下
 
@@ -75,7 +71,7 @@ npm install ice-scripts -g
   }
 ```
 
-### 5.验证
+### 4. 验证
 
 执行 `npm start` 进行区块预览
 
@@ -83,14 +79,9 @@ npm install ice-scripts -g
 
 ## 组件升级
 
-组件可以通过以下几步来进行升级
+组件可以通过以下几步来进行升级：
 
-### 1. 进入组件目录
-
-```bash
-cd blocks/ExampleComponent
-```
-### 2. 更新 package.json
+### 1. 更新 package.json
 
 修改 package.json 的 `start` 和 `build` 字段如下
 
@@ -101,13 +92,14 @@ cd blocks/ExampleComponent
     "prepublishOnly": "npm run build"
   }
 ```
-### 3. 安装依赖
+
+### 2. 安装依赖
 
 ```bash
 npm install ice-scripts -g
 ```
 
-### 4. 验证
+### 3. 验证
 
 执行 `npm start` 进行组件预览
 
