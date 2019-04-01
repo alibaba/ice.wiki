@@ -10,7 +10,7 @@
 
 ```bash
 cd blocks/ExampleBlock
-mkdir demo
+mkdir demo & cd demo
 touch index.html index.js
 ```
 
