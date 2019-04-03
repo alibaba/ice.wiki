@@ -1,6 +1,15 @@
 自飞冰开源以来，收到了很多有价值的意见和反馈，非常感谢大家的支持信任；目前飞冰团队维护了 4 个钉钉群，接近 3000 人，
 随着飞冰的不断发展，还会不断的有新成员的加入，除了飞冰现有的产品体系，我们在思考除此之外，还能在那些方面与大家进行双向交流和共同学习，基于此考虑，我们计划每天早上以早报的形式给大家推送社区最新的前端技术文章，也欢迎大家投稿和关注，对于飞冰来说，Iceworks 只是刚刚迈出去的第一步，但方向对了，就不怕路远，期待未来与你一路同行。 @2018-09-06
 
+## 飞冰早报@2019-04-03
+
+- [学习][微软出品：帮你一步步学习前端知识](https://github.com/Microsoft/frontend-bootcamp)
+- [分享][ES6、ES7、ES8、ES9、ES10新特性一览](https://juejin.im/post/5ca2e1935188254416288eb2)
+- [产品][一款精致强大的富文本编辑器](https://editorjs.io/)
+- [分享][2019年大前端技术趋势深度解读](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651014404&idx=2&sn=7ed7c965c10af5463b0ffadd9661ab61&chksm=bdbebd578ac93441467b1d81bc81141f2cecbee0b35dd625c62156d8f6abd33d1bea8661bea6&xtrack=1&scene=0&subscene=131&clicktime=1552918479&ascene=7&devic)
+- [新闻][Storybook 发布 5.0 版本](https://medium.com/storybookjs/storybook-5-0-db1d0f9c83b8)
+
+
 ## 早报@2019-04-02
 
 - [ICE 分享][我们是如何管理一个 1w+ stars 的开源仓库的](https://juejin.im/post/5ca2d01651882544136e923b)
