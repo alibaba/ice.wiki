@@ -3,7 +3,7 @@
 ice-devtools@2.2.0 带来了两个巨大变化：
 
 - 支持 Vue 物料：支持 vue 的物料模板（未来可以支持其他模板），基于此，ice-devtools 不再关心构建的事情，因此原有 React 区块/业务组件通过 `ice-devtools start/build` 启动物料预览及构建的方式将不再维护，而由 `ice-scripts` 承担
-- 增加了物料仓库自定义模板的功能
+- 通过 `.template` 目录增加物料仓库自定义模板的功能
 
 **这是两个比较大的变更，我们强烈建议业务升级。**
 
@@ -13,11 +13,15 @@ ice-devtools@2.2.0 带来了两个巨大变化：
 
 增加之后就可以自己改 `.template` 了，后续 `idev add block/component` 都会从这里添加。
 
-## 原有区块升级
+## React 区块/业务组件 `dev/build` 迁移到 `ice-scripts`
 
-开发构建工具由 ice-devtools 迁移到 ice-scripts：
+```bash
+tnpm i -g ice-scripts
+```
 
-### 1. 增加构建入口文件 `demo/`
+### 区块
+
+#### 1. 增加构建入口文件 `demo/`
 
 ```bash
 cd blocks/ExampleBlock
@@ -62,14 +66,13 @@ ReactDOM.render(
 
 ```
 
-### 2. 安装依赖
+#### 2. 新增 react-dom 依赖
 
 ```bash
 npm install react-dom --save-dev
-npm install ice-scripts -g
 ```
 
-### 3. 更新 package.json
+#### 3. 更新 package.json 的 scripts
 
 修改 package.json 的 `start` 和 `build` 字段如下
 
@@ -82,11 +85,9 @@ npm install ice-scripts -g
   }
 ```
 
-## 组件升级
+### 组件升级
 
-开发构建工具由 ice-devtools 迁移到 ice-scripts：
-
-### 1. 更新 package.json
+### 更新 package.json 的 scripts 命令
 
 修改 package.json 的 `start` 和 `build` 字段如下
 
@@ -96,10 +97,4 @@ npm install ice-scripts -g
     "build": "ice build",
     "prepublishOnly": "npm run build"
   }
-```
-
-### 2. 安装依赖
-
-```bash
-npm install ice-scripts -g
 ```
