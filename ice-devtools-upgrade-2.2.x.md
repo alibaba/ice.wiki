@@ -1,8 +1,11 @@
 # 物料预览&构建 升级
 
-从 ice-devtools 2.2.0 版本起，原有通过 `ice-devtools start/build` 启动物料预览及构建的方式，将不再维护，而由 `ice-scripts` 承担起 react 区块的预览逻辑。 这是为了更好扩展除 react 外的其他物料（例如 vue）。
+ice-devtools@2.2.0 带来了两个巨大变化：
 
-另外这个版本我们增加了物料仓库自定义模板的功能，强烈建议业务升级。
+- 支持 Vue 物料：支持 vue 的物料模板（未来可以支持其他模板），基于此，ice-devtools 不再关心构建的事情，因此原有 React 区块/业务组件通过 `ice-devtools start/build` 启动物料预览及构建的方式将不再维护，而由 `ice-scripts` 承担
+- 增加了物料仓库自定义模板的功能
+
+**这是两个比较大的变更，我们强烈建议业务升级。**
 
 ## 新增 .template 目录支持自定义模板
 
