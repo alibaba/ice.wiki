@@ -1,12 +1,20 @@
 # 物料预览&构建 升级
 
-从 ice-devtools 1.2.x 版本起，原有通过 `ice-devtools start/build` 启动物料预览及构建的方式，将不再维护，而由 `ice-scripts` 承担起 react 区块的预览逻辑。 这是为了更好扩展除 react 外的其他物料（例如 vue）
+从 ice-devtools 2.2.0 版本起，原有通过 `ice-devtools start/build` 启动物料预览及构建的方式，将不再维护，而由 `ice-scripts` 承担起 react 区块的预览逻辑。 这是为了更好扩展除 react 外的其他物料（例如 vue）。
 
-## 区块升级
+另外这个版本我们增加了物料仓库自定义模板的功能，强烈建议业务升级。
 
-原有的区块可以通过以下几步来进行升级
+## 新增 .template 目录支持自定义模板
 
-### 1. 增加 demo 文件
+初始目录可以直接复制这个 https://github.com/alibaba/ice/tree/master/templates/ice-react-material-template/template
+
+增加之后就可以自己改 `.template` 了，后续 `idev add block/component` 都会从这里添加。
+
+## 原有区块升级
+
+开发构建工具由 ice-devtools 迁移到 ice-scripts：
+
+### 1. 增加构建入口文件 `demo/`
 
 ```bash
 cd blocks/ExampleBlock
@@ -71,15 +79,9 @@ npm install ice-scripts -g
   }
 ```
 
-### 4. 验证
-
-执行 `npm start` 进行区块预览
-
-执行 `npm run build` 进行区块构建
-
 ## 组件升级
 
-组件可以通过以下几步来进行升级：
+开发构建工具由 ice-devtools 迁移到 ice-scripts：
 
 ### 1. 更新 package.json
 
@@ -98,9 +100,3 @@ npm install ice-scripts -g
 ```bash
 npm install ice-scripts -g
 ```
-
-### 3. 验证
-
-执行 `npm start` 进行组件预览
-
-执行 `npm run build` 进行组件构建
