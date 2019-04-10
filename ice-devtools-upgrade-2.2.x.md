@@ -7,16 +7,37 @@ ice-devtools@2.2.0 带来了两个巨大变化：
 
 **这是两个比较大的变更，我们强烈建议业务升级。**
 
-## 新增 .template 目录支持自定义模板
+你可以选择用工具自动升级，或手动升级：
+
+## 工具升级
+
+1. 安装升级工具
+
+```
+ npm install ice-devtools-updater -g
+```
+
+2. 在物料项目根目录执行 `ice-devtools-updater`，这个步骤会为项目补全 ice-devtools 所需的模板文件，及修改区块和组件的构建预览方式
+
+3. 安装 ice-scripts
+
+```
+ npm install ice-scripts -g
+```
+4. 进入区块或组件目录，重新安装依赖后，执行 `npm start` 和 `npm build` 验证升级是否成功
+
+## 手动升级
+
+### 新增 .template 目录支持自定义模板
 
 初始目录可以直接复制这个 https://github.com/alibaba/ice/tree/master/templates/ice-react-material-template/template
 
 增加之后就可以自己改 `.template` 了，后续 `idev add block/component` 都会从这里添加。
 
-## React 区块/业务组件 `dev/build` 迁移到 `ice-scripts`
+### React 区块/业务组件 `dev/build` 迁移到 `ice-scripts`
 
 ```bash
-tnpm i -g ice-scripts
+npm i -g ice-scripts
 ```
 
 ### 区块
